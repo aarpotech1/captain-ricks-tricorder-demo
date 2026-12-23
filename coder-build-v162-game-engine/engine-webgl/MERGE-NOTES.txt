@@ -1,0 +1,70 @@
+TRICORDER WEBGL STAGE — MERGE NOTES
+====================================
+Staged: Dec 23, 2026. NOT merged. The remerge build
+(tricorder-panel-remerge-166-on-162.html — 1.6.6 guts on the 1.6.2
+face) was in flight on another bench when this was staged, and no
+panel file was touched. This folder drops into that build when she
+lands and the Captain says merge.
+
+ENGINE DECISION (see the hunt report): Godot (MIT). This stage is a
+small Godot 4 project of its own so the panel export stays lean;
+Godot's Web export IS WebGL (WebGL2) under the hood — the stage the
+Captain ordered, on the engine the hunt picked. Its sibling project,
+../companion-3d/, is the full bridge companion on the same engine.
+
+WHAT IS HERE
+------------
+project.godot      The stage project (GL Compatibility renderer —
+                   the road that still runs on older phones).
+space_stage.tscn   Root scene: camera, two lights, deep-space
+                   background. Deliberately thin…
+space_stage.gd     …because the ship and stars are built in code at
+                   startup: the SS Doober (ORIGINAL design — long
+                   hull, brass-banded ring, twin engine pods, lit
+                   window band, bridge dome) from engine primitives,
+                   and a 1,200-star shell. No downloaded models, no
+                   model licenses to audit. Panel hooks on the root:
+                   set_heading(degrees), set_engine_glow(0..2).
+export_presets.cfg One preset: Web -> ./panel-export/index.html
+panel-host.html    The panel-side shell: the slot the export lives
+                   in, with an honest fallback face until the export
+                   exists. Read its header comment before merging.
+validate_godot.py  Structural checker for this project AND
+                   ../companion-3d/ (resource references, node
+                   parents, script balance). It verifies STRUCTURE,
+                   not pixels — see BENCH STATE.
+
+THE MERGE, STEP BY STEP (when the remerge lands)
+------------------------------------------------
+1. Install Godot once (editor ~65-90 MB zip + export templates
+   ~1.2 GB; exact steps and sizes in
+   ../companion-3d/EXPORT-NOTES.txt).
+2. Open THIS project in the editor, run it once (F6) to see the
+   stage live, then Project -> Export -> Web. Output lands in
+   ./panel-export/ (index.html, index.js, index.wasm, index.pck…).
+   Expect a multi-MB .wasm — the engine dominates the size, the
+   scene is tiny; measure the real number at export and write it
+   into the panel notes then. No size is claimed here ahead of
+   the fact.
+3. Copy panel-host.html's stage block into the SPACE deck of
+   tricorder-panel-remerge-166-on-162.html where her 2D sweep
+   canvas sits (the stage takes the sweep's slot; the sweep's data
+   readouts stay on the deck around it). Copy the export files
+   beside the panel per the panel build's own asset convention.
+4. Take the GODOT_CONFIG block from the export's generated
+   index.html and wire it into the host shell's startStage() call,
+   exactly as the shell's header describes.
+5. Later wiring (separate order, not this merge): the panel talks
+   to the stage through Godot's JavaScript bridge —
+   set_heading() follows the SPACE deck's course plot,
+   set_engine_glow() follows the engine readouts. The hooks are
+   already on the stage root, waiting.
+
+BENCH STATE
+-----------
+Verified on this bench Dec 23, 2026: validate_godot.py structural
+checks over both Godot projects (results in the hunt report).
+NOT verified here: an actual rendered frame. This bench carries
+no Godot binary and no headless browser, so no pixel has been
+produced and none is claimed. First true visual pass = step 2
+above, in the editor, before any merge.
