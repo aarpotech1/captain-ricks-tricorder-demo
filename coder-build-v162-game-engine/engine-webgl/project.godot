@@ -1,0 +1,23 @@
+; Engine configuration file.
+; Tricorder SPACE Stage — the panel's 3D window (Godot 4 project)
+; Exports to Web (WebGL2) and drops into the SPACE deck of the
+; remerge panel. See MERGE-NOTES.txt.
+
+config_version=5
+
+[application]
+
+config/name="Tricorder SPACE Stage"
+run/main_scene="res://space_stage.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.002, 0.003, 0.01, 1)

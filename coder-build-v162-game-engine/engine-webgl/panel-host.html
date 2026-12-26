@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!--
+  TRICORDER SPACE STAGE — PANEL HOST SHELL
+  ========================================
+  This is the panel-side shell for the Godot WebGL stage. It is a
+  SCAFFOLD: it renders nothing until the stage's Web export exists.
+
+  After the toolchain step (see MERGE-NOTES.txt), the Godot Web
+  export produces, next to this file:
+      index.js            (the Engine loader)
+      index.wasm          (the engine)
+      index.pck           (the stage project)
+      index.audio.worklet.js, index.worker.js (as the version emits)
+  The export's own generated index.html carries the exact
+  GODOT_CONFIG for that engine build — copy its config block into
+  the startStage() call below when merging, rather than trusting
+  any number typed here ahead of time. That is deliberate: the
+  config belongs to the export, not to this shell.
+
+  Until then, the fallback note below is what a visitor sees, and
+  it tells the truth: the stage is built, the export is pending.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tricorder — SPACE Stage</title>
+<style>
+  #tricorder-space-stage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #02030a;
+    border: 1px solid #3a3f4a;
+    overflow: hidden;
+  }
+  #tricorder-space-stage canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  #stage-fallback {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9fb4d8;
+    font: 14px/1.5 system-ui, sans-serif;
+    text-align: center;
+    padding: 1em;
+  }
+</style>
+</head>
+<body>
+<div id="tricorder-space-stage">
+  <div id="stage-fallback">
+    SPACE stage is built and staged.<br>
+    Her 3D window opens when the Godot Web export is run
+    (one toolchain step — see MERGE-NOTES.txt).
+  </div>
+  <!-- The Godot export's <canvas id="canvas"> is created here by
+       the engine at start; the export's own shell names it "canvas". -->
+</div>
+
+<script>
+  // Panel-side loader. Runs only when the export is actually present;
+  // otherwise the fallback above stays on the face, honestly.
+  (function () {
+    var EXPORT_JS = "index.js"; // produced by the Godot Web export
+    function startStage(config) {
+      var s = document.createElement("script");
+      s.src = EXPORT_JS;
+      s.onload = function () {
+        var engine = new Engine(config);
+        engine.startGame({
+          canvas: document.getElementById("tricorder-space-stage"),
+          onProgress: function () {}
+        }).then(function () {
+          var fb = document.getElementById("stage-fallback");
+          if (fb) fb.style.display = "none";
+        });
+      };
+      s.onerror = function () { /* fallback stays visible */ };
+      document.body.appendChild(s);
+    }
+    // At merge time, paste the exported index.html's GODOT_CONFIG
+    // object here and call startStage(GODOT_CONFIG).
+    window.TricorderSpaceStage = { start: startStage };
+  })();
+</script>
+</body>
+</html>

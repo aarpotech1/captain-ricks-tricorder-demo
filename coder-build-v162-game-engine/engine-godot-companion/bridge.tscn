@@ -1,0 +1,260 @@
+[gd_scene load_steps=27 format=3]
+
+[ext_resource type="Script" path="res://bridge.gd" id="1"]
+
+[sub_resource type="StandardMaterial3D" id="mat_deck"]
+albedo_color = Color(0.1, 0.11, 0.14, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="mat_wall"]
+albedo_color = Color(0.16, 0.18, 0.23, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="mat_brass"]
+albedo_color = Color(0.55, 0.42, 0.2, 1)
+metallic = 0.85
+roughness = 0.35
+
+[sub_resource type="StandardMaterial3D" id="mat_screen"]
+albedo_color = Color(0.02, 0.1, 0.1, 1)
+emission_enabled = true
+emission = Color(0.1, 0.9, 0.85, 1)
+emission_energy_multiplier = 1.6
+
+[sub_resource type="StandardMaterial3D" id="mat_chair"]
+albedo_color = Color(0.28, 0.1, 0.1, 1)
+roughness = 0.7
+
+[sub_resource type="StandardMaterial3D" id="mat_earth"]
+albedo_color = Color(0.15, 0.35, 0.85, 1)
+roughness = 0.6
+emission_enabled = true
+emission = Color(0.05, 0.15, 0.5, 1)
+emission_energy_multiplier = 0.35
+
+[sub_resource type="StandardMaterial3D" id="mat_moon"]
+albedo_color = Color(0.6, 0.6, 0.62, 1)
+roughness = 0.95
+
+[sub_resource type="StandardMaterial3D" id="mat_glass"]
+transparency = 1
+albedo_color = Color(0.6, 0.8, 1, 0.07)
+metallic = 0.2
+roughness = 0.1
+
+[sub_resource type="BoxMesh" id="mesh_deckbox"]
+size = Vector3(16, 0.2, 11)
+
+[sub_resource type="BoxMesh" id="mesh_backwall"]
+size = Vector3(16, 3.6, 0.3)
+
+[sub_resource type="BoxMesh" id="mesh_sidewall"]
+size = Vector3(0.3, 3.6, 11)
+
+[sub_resource type="BoxMesh" id="mesh_frontlow"]
+size = Vector3(16, 0.9, 0.3)
+
+[sub_resource type="BoxMesh" id="mesh_fronthigh"]
+size = Vector3(16, 0.5, 0.3)
+
+[sub_resource type="BoxMesh" id="mesh_frontside"]
+size = Vector3(3.5, 2.2, 0.3)
+
+[sub_resource type="BoxMesh" id="mesh_glass"]
+size = Vector3(9, 2.2, 0.05)
+
+[sub_resource type="BoxMesh" id="mesh_sill"]
+size = Vector3(9.4, 0.08, 0.4)
+
+[sub_resource type="BoxMesh" id="mesh_console"]
+size = Vector3(2.4, 1.05, 0.8)
+
+[sub_resource type="BoxMesh" id="mesh_screen"]
+size = Vector3(2.2, 0.7, 0.06)
+
+[sub_resource type="BoxMesh" id="mesh_seat"]
+size = Vector3(0.9, 0.18, 0.9)
+
+[sub_resource type="BoxMesh" id="mesh_seatback"]
+size = Vector3(0.9, 1.1, 0.16)
+
+[sub_resource type="BoxMesh" id="mesh_arm"]
+size = Vector3(0.12, 0.08, 0.7)
+
+[sub_resource type="CylinderMesh" id="mesh_pedestal"]
+top_radius = 0.14
+bottom_radius = 0.22
+height = 0.46
+radial_segments = 16
+
+[sub_resource type="SphereMesh" id="mesh_earth"]
+radius = 5.0
+height = 10.0
+radial_segments = 48
+rings = 24
+
+[sub_resource type="SphereMesh" id="mesh_moon"]
+radius = 0.8
+height = 1.6
+radial_segments = 24
+rings = 12
+
+[sub_resource type="Environment" id="env_main"]
+background_mode = 1
+background_color = Color(0.005, 0.005, 0.02, 1)
+
+[node name="Bridge" type="Node3D"]
+script = ExtResource("1")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("env_main")
+
+[node name="Deck" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+mesh = SubResource("mesh_deckbox")
+surface_material_override/0 = SubResource("mat_deck")
+
+[node name="Ceiling" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7, 0)
+mesh = SubResource("mesh_deckbox")
+surface_material_override/0 = SubResource("mat_wall")
+
+[node name="BackWall" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 5.35)
+mesh = SubResource("mesh_backwall")
+surface_material_override/0 = SubResource("mat_wall")
+
+[node name="SideWallL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.15, 1.8, 0)
+mesh = SubResource("mesh_sidewall")
+surface_material_override/0 = SubResource("mat_wall")
+
+[node name="SideWallR" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.15, 1.8, 0)
+mesh = SubResource("mesh_sidewall")
+surface_material_override/0 = SubResource("mat_wall")
+
+[node name="FrontLow" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, -5.35)
+mesh = SubResource("mesh_frontlow")
+surface_material_override/0 = SubResource("mat_wall")
+
+[node name="FrontHigh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.35, -5.35)
+mesh = SubResource("mesh_fronthigh")
+surface_material_override/0 = SubResource("mat_wall")
+
+[node name="FrontLeft" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.25, 2, -5.35)
+mesh = SubResource("mesh_frontside")
+surface_material_override/0 = SubResource("mat_wall")
+
+[node name="FrontRight" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, 2, -5.35)
+mesh = SubResource("mesh_frontside")
+surface_material_override/0 = SubResource("mat_wall")
+
+[node name="WindowGlass" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -5.35)
+mesh = SubResource("mesh_glass")
+surface_material_override/0 = SubResource("mat_glass")
+
+[node name="SillLow" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, -5.35)
+mesh = SubResource("mesh_sill")
+surface_material_override/0 = SubResource("mat_brass")
+
+[node name="SillHigh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1, -5.35)
+mesh = SubResource("mesh_sill")
+surface_material_override/0 = SubResource("mat_brass")
+
+[node name="Earth" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, -19)
+mesh = SubResource("mesh_earth")
+surface_material_override/0 = SubResource("mat_earth")
+
+[node name="Moon" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 5, -22)
+mesh = SubResource("mesh_moon")
+surface_material_override/0 = SubResource("mat_moon")
+
+[node name="ConsoleL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 0.525, -3.2)
+mesh = SubResource("mesh_console")
+surface_material_override/0 = SubResource("mat_deck")
+
+[node name="Screen" type="MeshInstance3D" parent="ConsoleL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, -0.3)
+mesh = SubResource("mesh_screen")
+surface_material_override/0 = SubResource("mat_screen")
+
+[node name="ConsoleC" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.525, -3.7)
+mesh = SubResource("mesh_console")
+surface_material_override/0 = SubResource("mat_deck")
+
+[node name="Screen" type="MeshInstance3D" parent="ConsoleC"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, -0.3)
+mesh = SubResource("mesh_screen")
+surface_material_override/0 = SubResource("mat_screen")
+
+[node name="ConsoleR" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 0.525, -3.2)
+mesh = SubResource("mesh_console")
+surface_material_override/0 = SubResource("mat_deck")
+
+[node name="Screen" type="MeshInstance3D" parent="ConsoleR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, -0.3)
+mesh = SubResource("mesh_screen")
+surface_material_override/0 = SubResource("mat_screen")
+
+[node name="Pedestal" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0.8)
+mesh = SubResource("mesh_pedestal")
+surface_material_override/0 = SubResource("mat_brass")
+
+[node name="Seat" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0.8)
+mesh = SubResource("mesh_seat")
+surface_material_override/0 = SubResource("mat_chair")
+
+[node name="SeatBack" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 1.24)
+mesh = SubResource("mesh_seatback")
+surface_material_override/0 = SubResource("mat_chair")
+
+[node name="ArmL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.52, 0.86, 0.8)
+mesh = SubResource("mesh_arm")
+surface_material_override/0 = SubResource("mat_chair")
+
+[node name="ArmR" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.52, 0.86, 0.8)
+mesh = SubResource("mesh_arm")
+surface_material_override/0 = SubResource("mat_chair")
+
+[node name="NamePlate" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.32, -5.14)
+pixel_size = 0.0045
+text = "SS DOOBER"
+font_size = 96
+modulate = Color(0.85, 0.66, 0.3, 1)
+
+[node name="BridgeGlow" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1, 0.5)
+light_color = Color(1, 0.85, 0.65, 1)
+light_energy = 1.1
+omni_range = 13.0
+
+[node name="ConsoleGlow" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3, -3.4)
+light_color = Color(0.45, 0.95, 0.9, 1)
+light_energy = 0.8
+omni_range = 6.5
+
+[node name="CameraRig" type="Node3D" parent="."]
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 4.6)
+fov = 62.0

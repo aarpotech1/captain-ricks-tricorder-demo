@@ -1,0 +1,49 @@
+EXPORT NOTES — THE ONE TOOLCHAIN STEP THIS PROJECT STILL OWES
+==============================================================
+Written Dec 23, 2026. This bench (the Linux VM the house builds on)
+has NO Godot binary installed, and no export was faked in its place.
+Everything below is the exact remaining road, with sizes checked
+against the Godot project's own release listings on Dec 23, 2026.
+
+WHAT TO GET (free, MIT-licensed engine — no account, no royalty)
+----------------------------------------------------------------
+Source: godotengine.org/download, or the matching release on
+GitHub (godotengine/godot, Releases). Get the SAME version for the
+editor and the templates. Current stable line at writing: Godot 4.x
+(4.7/4.8 assets were current on the download page).
+
+1. The editor — a single self-contained executable, no installer:
+   - Linux x86_64 zip:  ~64-89 MB depending on version
+   - Windows win64 zip: ~67-86 MB
+   Unzip it anywhere and run the binary. That is the whole install.
+
+2. The export templates (.tpz): ~1.2 GB (1.19-1.28 GB by version).
+   In the editor: Editor menu -> Manage Export Templates ->
+   Download and Install (it fetches the .tpz itself), or install a
+   .tpz downloaded by hand. Templates are only needed to EXPORT;
+   the project opens, edits, and runs in the editor without them.
+
+THEN, IN THE EDITOR
+-------------------
+1. Import this folder as a project. First open normalizes the
+   export presets (the editor fills any option keys newer versions
+   added) — re-save when it asks. If any hand-written scene value
+   needs a nudge, this first open is where it shows, in the open.
+2. Press F6 (run scene) — the bridge should drift, Earth should
+   turn, the console light should breathe.
+3. Project -> Export: three presets are ready (Windows Desktop,
+   Linux/X11, Web). Export paths land in ../exports/ next to this
+   folder. The Web export is also the payload the panel stage
+   (../webgl-stage/) hosts — see its MERGE-NOTES.txt.
+
+WHAT A TRUE UNREAL BUILD WOULD TAKE INSTEAD (for the record)
+------------------------------------------------------------
+Unreal Engine is Epic's, under the Unreal Engine EULA — source-
+available, NOT open source (Epic's own FAQ: engine code "stays
+under the EULA"; it cannot be relicensed MIT/GPL; games owe a 5%
+royalty past $1M gross). A true Unreal companion would need: an
+Epic account + EULA acceptance, the Unreal Editor download
+(tens of GB with engine + templates), and a Windows-class build
+machine to cook packages. That road stays open if the Captain
+ever calls for it; the free-engine road above is the one this
+project is built on.
