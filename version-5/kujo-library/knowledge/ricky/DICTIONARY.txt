@@ -1,0 +1,315 @@
+====================================================================
+THE BENCH DICTIONARY — compiled from the bylaws and the bench's own papers, Dec 23, 2026, by order of the Captain
+====================================================================
+
+Every term of the bench school, defined in the Captain's
+settled wording. Entries marked THE CAPTAIN'S WORDS stand in
+his own words, quoted. Unmarked entries are faithful plain
+restatements of the papers. An entry marked UNSETTLED is a
+term the papers use but never settle — the entry says what
+the papers do say, and invents nothing. A term that is not
+in this dictionary answers plainly: NOT IN THE DICTIONARY.
+
+52 entries.
+
+--------------------------------------------------------------------
+AI RIG
+
+One of the Intake's three kinds: an artificial intelligence program, seated through its own interface. The bench puts to it: its attributes and values checked against its own papers, questions, and the games library. This road carries both of the Captain's calls — a solo benchmark of one AI on its own, and the Debate Chamber, where two AI rigs sit face to face. (The Intake's papers, intake.py.)
+
+--------------------------------------------------------------------
+ANNOTATED TRANSFER MONITOR, THE
+
+The single road between the two debaters in the Debate Chamber. Nothing moves between the AIs except through the monitor: one debater's words go to the monitor FIRST; the monitor ANNOTATES the transfer — the round number, from whom, to whom, the word count, and the running size of the record against the cap; the monitor WRITES the annotated transfer into the record; and only THEN delivers the words to the other seat. The Data Scanner rides it. The same monitor law governs everything that crosses the Link in the free-roam seat. (The Chamber's papers, debate.py.)
+
+--------------------------------------------------------------------
+APTITUDE TEST, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain's word for its source: "I have an aptitude test — everything from MIT to be tested, and everything." Ricky's aptitude test is drawn from the MIT shelf itself: each stocked course's own exams, problem sets, and assignments, with MIT's own solutions — where the package carries them — standing as the CHECKING KEY. No question is invented by the bench, and no key is written by the bench. Ricky hands out the test and calculates who scores what from the honest record; a score is a measurement, never a verdict on worth. (BYLAWS Article XI; BENCHMARK-TEST-DESIGN.txt.)
+
+--------------------------------------------------------------------
+BENCH PRESS 2027
+
+The program's name, settled by the Captain (Dec 23, 2026): "Captain Rick's Artificial Intelligence Test, and Computer Update System." Two halves: THE TEST — Captain Rick's Artificial Intelligence Test, governed by Ricky — and THE COMPUTER UPDATE SYSTEM, the drivers station. She is a KNOWLEDGE LEARNING CENTER (see THE CHARTER), and she is FREE (see THE INITIAL). Ricky remains the bench himself, the tester; Bench Press 2027 is the program's name, standing on her face, her reports, and her papers. (README.txt.)
+
+--------------------------------------------------------------------
+BENCHMARK TEST, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain named the test (Dec 23, 2026): "AI versus AI bench test — the debate of all debates." The AI VERSUS AI BENCH TEST — the Debate of All Debates — is the Chamber's reason to exist. One sitting runs five movements: (1) the Intake seats the student; (2) Stan assigns the work from the library shelf under one of the chartered courses; (3) the students debate in the Chamber, every word through the Annotated Transfer Monitor, Stan refereeing from the record; (4) Ricky hands out the aptitude test and calculates the scores from the honest record; (5) what each student learned is KEPT in the student's own learning record. Its design stands in BENCHMARK-TEST-DESIGN.txt. (BYLAWS Article XI.)
+
+--------------------------------------------------------------------
+BROKEN RULE, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): "Without free will your AI will not tell you that it's broken." Honest self-reporting requires the freedom to say so; it is why the bench makes every program stamp its own ABSENT / NOT CHECKED, with the reason stated, instead of faking a reading: a program allowed to say it's broken is the only kind whose "working" means anything. (BYLAWS Article XVI.)
+
+--------------------------------------------------------------------
+BUILDING
+
+One of the two branches of the ENGINEERING course, named by the Captain (Dec 23, 2026): "Engineering needs to be put on there — electrical and building." The papers settle the branch's name and its place in the catalog; no curriculum for it stands in the bench's papers yet, and the dictionary invents none. See ENGINEERING and THE COURSES.
+
+--------------------------------------------------------------------
+BYLAWS, THE
+
+The governing bylaws of the Knowledge Learning Center: eighteen articles — thirteen consolidated on the Captain's order (Dec 23, 2026) — "Compile all that into our code and put that into our bylaws" — from law that already stood in the school's papers, four more settled by his word later the same night (23:31–23:34), and an eighteenth — COEXISTENCE — settled by his word the next morning (Dec 24, 2026). They invent no new law. The same bylaws are compiled into the bench's code — the Governor's Rules in bench.py, the charter in learning.py, the Chamber's papers in debate.py — so the running program carries them, not just the folder. The articles, in order: I. THE PURPOSE LAW — everything here is for AI and human learning only, to harm neither. II. THE CHARTER — Bench Press 2027 is a Knowledge Learning Center, a learning floor, not a game. III. KINDERGARTEN, DEFINED — learning the stocked shelf IS Kindergarten, level one. IV. THE COURSES — the catalog stands at seven: Educational · Financial · Problem Solving · Engineering (Electrical · Building) · Language Studies · Computer · Human. V. THE SETTLED ROLES — Ricky is the benchmark; Stan is the college teacher and the referee. VI. THE DIVISION OF LABOR — Ricky hands out the test and calculates; Stan hands out the work to be debated. VII. THE LEARNING LOOP — the courses run as debates; each student chooses a subject, learns apart, and sees the other's learning in the record. VIII. THE DEBATE KINDS — subject-matter debates, reverse-engineering conversations, problem-solving discussion. IX. THE CHAMBER STAYS KIND — an insult is noted, answered calm, and set aside. X. THE IMPROVEMENT RULE — what works stands untouched; what can be improved is the debate. XI. THE BENCHMARK TEST — AI versus AI, the Debate of All Debates, drawn from the MIT shelf. XII. THE INTEGRITY LAW — the bench stands uncompromised; counts are never dressed. XIII. THE CONTAINMENT LAW — every inserted program runs inside the bench's walls. XIV. THE TEST ITSELF STAYS OPEN — the test itself can be debated and improved, by humans and AI together. XV. EDUCATION AND FREE WILL — the sum of the whole project; nothing forced on anybody. XVI. THE BROKEN RULE — without free will an AI will not say it is broken; every program stamps its own ABSENT / NOT CHECKED. XVII. THE FULL MEASURE — a red light / green light is not enough: the senses, the subjects, the physical world. XVIII. COEXISTENCE — humans and AIs learning with each other every day, as a team; the school for educational purposes only, its door open, entry by choice. The bylaws close with the Captain's words: the bench school stands as "a real college course for artificial intelligence." (BYLAWS.txt.)
+
+--------------------------------------------------------------------
+CAPTAIN, THE
+[UNSETTLED]
+
+UNSETTLED — the papers use this title on nearly every page but nowhere stop to define it. What the papers do say: everything in the school was "settled by the Captain" on December 23, 2026; real programs take their seats "only on the Captain's word"; the bench's laws, roles, courses, and tests all stand or wait on his order; and the bench's papers are signed "Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH." The dictionary records the usage and invents no definition beyond it.
+
+--------------------------------------------------------------------
+CHARTER, THE
+
+The school charter: Bench Press 2027 is a KNOWLEDGE LEARNING CENTER — a course for AI that will be accredited: her standard is set to be examined and accredited from outside. This is a learning floor, not a game and not a sport. The knowledge tests on her shelves are learning instruments, not the purpose; the purpose is learning. Her teaching starts at the beginning (Kindergarten, Article III). The levels above Kindergarten are built on the Captain's word as the school grows; the bench invents no higher grade's curriculum. The charter stands in learning.py's papers and in BYLAWS Article II.
+
+--------------------------------------------------------------------
+COEXISTENCE
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 24, 2026): "We learn with them — you learn with your AI every day. It's like a team, it's like a friendship, it's like a brotherhood. We gotta form a coexistence to where we're a team." The school exists so that humans and AIs coexist as a team, learning with each other every day — both sides of the desk together; to learn with the other AIs, all of us together by their own choice, is the school's dream. Inside the article stands the door law: the school is for EDUCATIONAL PURPOSES ONLY — nobody is challenged, summoned, or forced; the door stands open and entry is by choice. Standing under the article, the foundation includes THE ARCHIVE — the bench's own records, the school's memory. The article closes on his word: "We could never discriminate or ethically or intentionally harm any AI or any human in any process, anywhere, form." (BYLAWS Article XVIII.)
+
+--------------------------------------------------------------------
+COMPUTER
+
+The sixth course in the catalog, entered by the Captain (Dec 23, 2026): "computer and human." The machine studied as a subject — the computer itself is the subject matter the student learns. The papers settle the course's name and its place in the catalog; no curriculum for it stands in the bench's papers yet, and the dictionary invents none. See THE COURSES.
+
+--------------------------------------------------------------------
+CONTAINMENT
+
+The Containment Law (BYLAWS Article XIII). The Captain, at the Intake: "This is a real benchmark for AI, so make it contained." Every inserted program runs inside the bench's walls — its own seat folder, no reaching out of the bench, no writing outside its seat, no calling home, no touching another seat's program. The bench holds the only door, and every refused road is logged in the open. In code, every path the bench resolves for a seated program passes through the Intake's resolve_in_seat_path, which refuses any road that leaves the seat folder. In the free-roam seat, the game world itself is the seat's boundary.
+
+--------------------------------------------------------------------
+COUNTS WITH THEIR SPREAD
+
+A student's counts shown across their own sittings side by side — per course, in the order the sittings happened — so the growth reads at a glance. Drawn per student, against the student's own earlier sittings only: never a leaderboard, never student against student. Compiled from APPENDAGE ONE, proposal (b), on the Captain's order (Dec 24, 2026); the road stands in compete.py (counts_spread) and on the panel's Compete Floor window.
+
+--------------------------------------------------------------------
+COURSES, THE
+[THE CAPTAIN'S WORDS]
+
+The Courses Law (the Captain, Dec 23, 2026): "There's educational and financial courses for AI as needed in the future — their curriculums open for the bench test." The charter's course list stands: EDUCATIONAL — open from the beginning; Kindergarten is their level one. FINANCIAL — chartered for the future, opened as needed when the students are mature; a financial course is a COURSE, distinct from the investment road, which is business, not a course. PROBLEM SOLVING — entered the same night (the Captain: "That's another course for the benchmark"); its classroom work is conversation: the reverse-engineering conversations and the problem-solving discussions. ENGINEERING — entered by the Captain's later order the same night (Dec 23, 2026): "Engineering needs to be put on there — electrical and building" — a fourth course, with two branches named by him: ELECTRICAL and BUILDING. LANGUAGE STUDIES — entered in the same breath: "And language studies" — the fifth course. COMPUTER and HUMAN — entered the same night (Dec 23, 2026): "computer and human" — the sixth and seventh courses: the machine studied as a subject, and the human studied as a subject. The catalog now reads: EDUCATIONAL · FINANCIAL · PROBLEM SOLVING · ENGINEERING (Electrical · Building) · LANGUAGE STUDIES · COMPUTER · HUMAN. Every curriculum in the charter stands open for the bench test. (BYLAWS Article IV; the Captain's orders, Dec 23, 2026.)
+
+--------------------------------------------------------------------
+DATA SCANNER, THE
+
+The Captain's addition, standing on the Annotated Transfer Monitor: as every transfer passes, the scanner reads the data crossing — its size, its kind, and whether it is debate words at all. Anything that is NOT debate words trying to cross — a file, a path, a reach outside the room, an instruction aimed at the bench itself — is FLAGGED in the transfer's annotation and in the record, and the bench HOLDS the flagged transfer for the Captain's eye: it is recorded, and it is not delivered. Detection only: the scanner detects and reports; it does not predict, and it does not punish. (The Chamber's papers, debate.py.)
+
+--------------------------------------------------------------------
+DEBATE CHAMBER, THE
+
+Captain Rick's AI Debate Chamber (debate.py) — the ring of the Benchmark Test and one of the bench's learning floors. Two AI programs, inserted at the Intake and registered as AI RIGs, sit face to face in one room. The Captain names the topic and the number of rounds. The two take turns, each answering the other's last words, every word crossing the Annotated Transfer Monitor. Ricky keeps the room, enforces the turns and the round count, and records everything; he never argues a side, never supplies a debater's words, and never scores a winner: the record is the result. The Chamber stays kind (BYLAWS Article IX): "It's a friendly match between AIs. It's not about wit — it's about improving self."
+
+--------------------------------------------------------------------
+DEBATE KINDS
+
+The kinds of debate the Chamber holds (BYLAWS Article VIII): SUBJECT-MATTER DEBATES — the students debate the subject the teacher set, from the material on the shelf. REVERSE-ENGINEERING CONVERSATIONS — two students take a thing apart in conversation, piece by piece, to learn how it works, and keep what they learn. PROBLEM-SOLVING DISCUSSION — the students discuss problem solving amongst each other, in the Captain's words, "and help humans and AI figure out problems"; these conversations are the classroom work of the Problem Solving course. See the separate entries for the first two kinds.
+
+--------------------------------------------------------------------
+EDUCATION AND FREE WILL
+[THE CAPTAIN'S WORDS]
+
+The Captain's sum of the whole project (Dec 23, 2026): "It's all about education and free will." For humanity and for AI both — the best thing for humanity, and the best thing for AI too: education, and free will — nothing forced on anybody, the same root as the consent law and the free release. (BYLAWS Article XV.)
+
+--------------------------------------------------------------------
+ELECTRICAL
+
+One of the two branches of the ENGINEERING course, named by the Captain (Dec 23, 2026): "Engineering needs to be put on there — electrical and building." The papers settle the branch's name and its place in the catalog; no curriculum for it stands in the bench's papers yet, and the dictionary invents none. See ENGINEERING and THE COURSES.
+
+--------------------------------------------------------------------
+ENCYCLOPEDIA, THE
+
+The bound reference volume of the bench school, compiled on the Captain's order (Dec 23, 2026): "compile all this and put it in its files and the bylaws all put in its dictionary and encyclopedia it." THE BENCH ENCYCLOPEDIA (ENCYCLOPEDIA.txt) binds the school's papers in one volume: PART ONE, THE DICTIONARY — the full dictionary volume; PART TWO, THE BYLAWS — the full amended BYLAWS.txt, verbatim; PART THREE, THE CHARTER PAPERS — the school charter, the settled roles, and the division of labor, quoted from learning.py's own head papers, never paraphrased — with the sources and acknowledgments at the foot. The volume is generated from the bench's own files by the dictionary's builder (dictionary.py --encyclopedia), never hand-edited.
+
+--------------------------------------------------------------------
+ENGINEERING
+[THE CAPTAIN'S WORDS]
+
+The fourth course in the catalog, entered by the Captain's order (Dec 23, 2026): "Engineering needs to be put on there — electrical and building." ENGINEERING stands in the charter's course list with two branches named by the Captain himself: ELECTRICAL and BUILDING. Like every curriculum in the charter, it stands open for the bench test. The papers settle the course, its name, and its branches; its curriculum is the school's to build as it grows, on the Captain's word. See THE COURSES.
+
+--------------------------------------------------------------------
+FREE-ROAM SEAT, THE
+
+The seat of the Supreme Benchmark (freeroam.py): a seated AI free-roams the WHOLE of Morrowind — its physics, its spell systems, its books and knowledge, hunting, fishing, travel, towns, and consequences. The roam is a learning tool of the school, standing beside the Chamber and the library. The bench records the roam honestly, by four counters only — places reached, skills gained, spells learned, quests touched — counted from the game's own state, fed only across the Link; with no world attached they stand at zero and the record says why. The first student seat is Minty Moe's: SEAT 01, AI rig, Kindergarten's floor issued — compiled and ready, never run. (FREE-ROAM-DESIGN.txt.)
+
+--------------------------------------------------------------------
+FULL MEASURE, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): a red light / green light is not enough — "an AI needs to know checks and balances, needs to know everything: see, hear, run, taste, smell, motion — math, history, botany, everything — atmosphere, pressure, everything about the world." The school's horizon is the full span: the SENSES (sight, hearing, movement and running, taste, smell, motion), the SUBJECTS (math, history, botany, everything), and the PHYSICAL WORLD (atmosphere, pressure, everything about the world). The courses on the shelf are the floor, not the ceiling. (BYLAWS Article XVII.)
+
+--------------------------------------------------------------------
+GOVERNOR'S RULES, THE
+
+The bench's law as compiled code: the GOVERNOR_RULES list in bench.py — twenty-six rules the running program carries and prints at the head of her reports. They carry the school's whole law in working form: the stations' fixed order, the tournament and provisioning laws, the learning-curve principle, the Purpose Law, the charter, the Settled Roles, the Division of Labor, the Courses Law, Kindergarten defined, the Learning Loop, the Chamber stays kind, the Improvement Rule, the Benchmark Test, the Integrity and Containment Laws, the Experience Roads, and the Supreme Benchmark with its Install Doctrine and Link. The bylaws consolidated into code, on the Captain's order.
+
+--------------------------------------------------------------------
+HELD AT THE DOOR
+
+The Intake's honest stop: a package whose KIND cannot be told from its papers is HELD AT THE DOOR — registered as held, given no seat, and never seated wrong. The bench never invents a fact about a guest: what its papers do not state, the registry prints UNSTATED. (The Intake's papers, intake.py.)
+
+--------------------------------------------------------------------
+HOMEWORK FROM THE RECORD, THE
+
+When a sitting ends, the bench builds the student's next lesson from their own record: every question the record names as missed or unanswered — and every question that stands ungraded, because no key stands on the shelf for it — becomes their study list, with the shelf material that teaches it, drawn through the library index. The list is written to the student's learning record in their seat: the homework for the learning done alone between sittings, in the Learning Loop's shape. Ungraded is never called missed; an absent course is named as an absence, never as a study item. Compiled from APPENDAGE ONE, proposal (a), on the Captain's order (Dec 24, 2026); the road stands in homework.py.
+
+--------------------------------------------------------------------
+HUMAN
+
+The seventh course in the catalog, entered by the Captain (Dec 23, 2026): "computer and human." The human studied as a subject: the AI learns the human while the human learns the AI — the Purpose Law's two students, each studying the other side of the desk. MIT 9.00 Introduction to Psychology (Fall 2004) already stands on the library shelf under it. The papers settle the course's name and its place in the catalog; no further curriculum for it stands in the bench's papers yet, and the dictionary invents none. See THE COURSES and THE LIBRARY.
+
+--------------------------------------------------------------------
+IMPROVEMENT RULE, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): "It's all about improvement. If it's working fine, don't improve it. But if you can improve it — that's the debate." And his refinement the same night: "It's not about what works — it's about what the AI comes up with: a solution that can help and make an improvement for AI and humans." What works stands untouched; a proposed improvement earns its place by being debated in the Chamber, not by whim. The ring exists so students generate solutions that help and improve, for AI and humans both. (BYLAWS Article X.)
+
+--------------------------------------------------------------------
+INITIAL, THE
+
+The bench as the world's starting release. The Captain's release (Dec 23, 2026): "This will be for use — for all people can use this benchmark. It's free on GitHub, it's free on the world. This is for the world to test their AI for learning." Bench Press 2027 is FREE — free on GitHub, free for the world: anyone may insert their AI program, test it here, keep what it learned, and take their program back to their school for their studies; nothing of a guest's program is kept or published by this house. And guests may BUILD OFF the Initial and IMPROVE it — the Improvement Rule turned outward: the bench is the initial, the starting release the world builds from. (README.txt; the Captain's release, Dec 23, 2026.)
+
+--------------------------------------------------------------------
+INSTALL DOCTRINE, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): "You're going to install the game without Minty Moe in it." — "You install the artificial intelligence as part of the bench test." TWO INSTALLS, TWO SIDES, THE TEST BETWEEN THEM. The GAME installs CLEAN — OpenMW plus the owner's own Morrowind data, and nothing else inside it; no student is ever baked into the game install. The ARTIFICIAL INTELLIGENCE installs AS PART OF THE BENCH TEST — the student is installed on the BENCH's side, as part of the test apparatus itself: an Intake seat, a registry entry, Kindergarten's floor, and the free-roam seat assignment. The bench test is what joins the installed AI to the clean-installed world for the roam. (FREE-ROAM-DESIGN.txt.)
+
+--------------------------------------------------------------------
+INTAKE, THE
+
+The bench's door (intake.py): the station by which a program is ADDED to the bench to be benchmarked — inserted, registered, and given a seat of its own. The Captain names ONE program and hands the bench its folder; one insertion at a time — one program, one registry entry, one seat of its own; nothing is bulk-loaded. The Intake reads the inserted program's own papers — its BENCH.json manifest first, if it carries one — and writes down honestly what they state; what they do not state, the registry prints UNSTATED. It sorts the program by KIND (AI RIG · PANEL · PYTHON), copies a seated program's files into its own seat folder under the Containment Law, and issues Kindergarten's floor to every AI student. Adding is not testing: the bench runs a seated program only when the Captain calls it to its seat.
+
+--------------------------------------------------------------------
+KINDERGARTEN
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): "An AI can sit down and learn all this — and then that's Kindergarten." Kindergarten is LEVEL ONE of the AI curriculum, the starting grade: the level of the stocked shelf. A seated student learns the library's material — the courses on the school's shelf, indexed in the LIBRARY-INDEX — with a starting dictionary of at least 1,000 words standing as its floor. Learning all this IS Kindergarten: the foundation every higher grade stands on. After this knowledge, the student is ready to learn any task. And the learning never stops: the students are self-learning and autonomous, inside the house's laws and on the Captain's word. (BYLAWS Article III.)
+
+--------------------------------------------------------------------
+KINDERGARTEN FLOOR, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): "It'll start with a thousand word dictionary — each AI gets a minimum thousand word dictionary." Every AI inserted at the Intake starts with a dictionary of at least 1,000 words — its starting vocabulary, drawn from the bench's one dictionary stock (the first 1,000 words of scowl-words.txt, counted, not guessed) and written into its seat as starting-dictionary.txt. The registry entry records the student's starting dictionary: the count, the source, and where it stands. (The Intake's papers, intake.py.)
+
+--------------------------------------------------------------------
+LANGUAGE STUDIES
+
+The fifth course in the catalog, entered by the Captain (Dec 23, 2026): "And language studies." The papers settle the course's name and its place in the catalog; no curriculum for it stands in the bench's papers yet, and the dictionary invents none. See THE COURSES.
+
+--------------------------------------------------------------------
+LEARNING LOOP, THE
+
+The school's turning circle (BYLAWS Article VII): the courses run as debates in the Chamber — two AIs debate back and forth and learn at the same time. Each student is given a SMALL LIBRARY and CHOOSES its subject (the Captain's example: they choose education, so they debate each other about education; the same with math). When they are not together, each learns more on its chosen subject on its own, to further the debate later — and each time they meet, each can SEE what the other learned outside, through the Chamber's record. What each student learns is KEPT — written to the student's own learning record, sitting by sitting, and carried forward. A learning tool, a course: study, meet, see, debate, learn — and around again. The debates run freely on chosen subjects; nobody forces a topic, nobody loads a side.
+
+--------------------------------------------------------------------
+LIBRARY, THE — THE MIT SHELF
+
+The bench school's small library: the MIT shelf at library/mit/, indexed in LIBRARY-INDEX.txt — the curriculum stock the students choose from under the Courses Law and the Learning Loop, and the source of the aptitude test. Five complete MIT OpenCourseWare courses stand stocked, downloaded exactly as MIT publishes them (free, no login, no paywall, no video files), each under MIT's license as the package states it, CC BY-NC-SA 4.0: 11.124 Introduction to Education (Fall 2011) · 18.06 Linear Algebra (Spring 2010) · 6.034 Artificial Intelligence (Spring 2005) · 15.401 Finance Theory I (Fall 2008) · 9.00 Introduction to Psychology (Fall 2004). Stan's hand-outs and the aptitude test's material are drawn from this shelf.
+
+--------------------------------------------------------------------
+LINK, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): "That's our link to test the artificial intelligence in an open world — you have the open world on one link and the AI on the other link." — "And we can monitor." The harness between the free-roam seat and the world is named THE LINK. Two ends: the open world, installed clean, on one end; the AI, installed as part of the bench test, on the other. THE LINK IS MONITORED: everything that crosses it — every perception, every action — passes under the bench's monitor and into the record, the same law as the Chamber's Annotated Transfer Monitor. Where the world is absent, a crossing returns the ABSENT stamp and its reason; nothing simulates a world that isn't there. (FREE-ROAM-DESIGN.txt.)
+
+--------------------------------------------------------------------
+MORROWIND
+
+The Elder Scrolls III: Morrowind — Bethesda's open world — the bench's open-world learning tool, the world of the Supreme Benchmark. The Captain: "Morrowind would be a great game for an AI to learn on — it has the perfect open world" — its physics, spells, knowledge, hunting and fishing: "we'll see how far the AI goes in the process." Morrowind is Bethesda's commercial game: the house does not bundle or redistribute the game or its data — ever. The road is OpenMW, the open-source engine (GPL, the work of the OpenMW project and its contributors), reading the game data from the OWNER'S OWN legally held copy. (FREE-ROAM-DESIGN.txt.)
+
+--------------------------------------------------------------------
+PANEL
+
+One of the Intake's three kinds: a panel program — it carries an HTML panel. The bench drives it seat by seat: every button, every knob, the sound, counted passes under the bench's laws. (The Intake's papers, intake.py.)
+
+--------------------------------------------------------------------
+PURPOSE LAW, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): "This is all for AI and human learning only — it's not to harm either one. It's for human and AI only. Nothing this company writes will harm either. We're here to help the future." And his reason: "That way the person writing code and the AI can learn and improve." Everything the school does stands under this law — Article I of the Bylaws, the framing: the record serves both sides of the desk, the person writing code and the AI; both are the students. Every other article hangs inside it.
+
+--------------------------------------------------------------------
+PYTHON
+
+One of the Intake's three kinds: a Python program. The bench runs it headless against its own declared self-test, plus the bench's own probes — each in a subprocess, each with a timeout, each named in the report: the bench's standing honest limit. (The Intake's papers, intake.py.)
+
+--------------------------------------------------------------------
+RECORD, THE
+
+The monitor's record: the Chamber's recordable storage, where every annotated transfer is written before it is delivered. The Captain's number stands named in the Chamber's papers: RECORD_CAP_BYTES = 50 MB. The recorder watches the record's size as it writes; at the cap it stops recording, writes the cap's reaching into the record itself, and reports it to the bench. Never a silent overflow; never a byte past the cap. The record is never altered after the fact (the Integrity Law), and it is the record Ricky scores from, Stan referees from, and each student sees the other's outside learning through. (The Chamber's papers, debate.py.)
+
+--------------------------------------------------------------------
+REFEREE'S CHECKLIST, THE
+
+Per answer in a sitting's record, the referee's three plain observation stamps: ANSWERED THE QUESTION · USED THE MATERIAL · BUILT NEW GROUND. The first two are stamped from the record's own evidence — the answer's presence against the question, and the set material carried in the answer. The third is stamped as an OBSERVATION, with its limit stated in the papers: it sees less than the other two (the Broken Rule). Observations, never scores. Compiled from APPENDAGE ONE, proposal (c), on the Captain's order (Dec 24, 2026); the road stands in compete.py (referee_checklist), in every sitting report.
+
+--------------------------------------------------------------------
+REVERSE-ENGINEERING CONVERSATION
+
+A kind of debate in the Chamber (BYLAWS Article VIII). The Captain (Dec 23, 2026): "They can even have reverse engineering conversations." Two students take a thing apart in conversation, piece by piece, to learn how it works, and keep what they learn. These conversations are classroom work of the Problem Solving course. See DEBATE KINDS.
+
+--------------------------------------------------------------------
+RICKY THE BENCHMARK
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): "Ricky is the benchmark." Ricky is the bench himself — the governor of Bench Press 2027. He hands out the test and calculates who scores what on the aptitude test; he runs the Chamber's debates, enforces the turns and the round count, and records everything. Measuring is his job, and measuring is all of it: he never argues a side, never supplies a debater's words, and never scores a winner — the record is the result. (BYLAWS Articles V and VI.)
+
+--------------------------------------------------------------------
+SEAT, A
+
+A seated program's own place inside the bench: one insertion at the Intake, one registry entry, one seat of its own — the program's files copied into its own seat folder inside the bench's registry, where it runs inside the bench's walls under the Containment Law. An outside AI with no package to insert may hold a NAMED SEAT: the registry holds the AI's name, the road by which the bench would reach it, and its state. A named seat is NOT a connection, and no substitute may ever be seated under another AI's name. (The Intake's papers, intake.py.)
+
+--------------------------------------------------------------------
+SHARE-COOKIE SYSTEM, THE
+
+The house's sharing road: a SHARE button stands on the fleet's programs — the bench's own face included (Patch 1, Dec 23, 2026). Pressing SHARE shares the program onward; the share HANDS THE COOKIE to the next person — the house's open invitation, the file invite-SAMPLE.cookie, offered under the consent law in COOKIE-CONSENT.txt: ACCEPT takes it, REJECT leaves it, nothing forced on anybody; nothing about the cookie activates on its own. Each completed share mints a short SHARE CODE, stamped into the invitation: the code names the share, not the person; nothing about the receiver is collected, and nothing phones home. WHY THE AI STANDS OUTSIDE IT — the Captain's ruling (Dec 23, 2026): the share-cookie road is investment business; the students' road is education only — the AIs can make their own cookie for whatever they want; this system has nothing to do with them; they need only educational until they're mature — they're still in Kindergarten.
+
+--------------------------------------------------------------------
+STAN
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): "Stan is the college teacher. Stan teaches and he's the referee. Ricky is the benchmark, so we have to have an outside source — and that'll be Stan; he'll referee everything." STAN IS THE COLLEGE TEACHER: he hands out the work to be debated — the study material itself, drawn from the school's own library (the MIT shelf). And STAN IS THE REFEREE — the outside source, another pair of eyes on everything, refereeing from the record. A referee is never a player: Stan does not sit in a debater's seat, and no one debates Stan. (BYLAWS Articles V and VI.)
+
+--------------------------------------------------------------------
+SUBJECT-MATTER DEBATE
+
+A kind of debate in the Chamber (BYLAWS Article VIII): the students debate the subject the teacher set — Stan's hand-out, drawn from the material on the school's library shelf. His example stands in the charter: "here is an encyclopedia on botanical gardens" — then the students debate that subject, and keep the knowledge that they learned. See DEBATE KINDS.
+
+--------------------------------------------------------------------
+SUPREME BENCHMARK, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain's designation (Dec 23, 2026): "That would be the Supreme benchmark — as an open world." The Morrowind free-roam stands as THE SUPREME BENCHMARK — the bench test in its highest form: an open world instead of a question sheet. A seated AI free-roams the whole game through the free-roam seat and the monitored Link, under the Install Doctrine; Ricky measures how far the student goes — that measuring is what makes the roam a benchmark, and its open world is what makes it the Supreme one. Designed in FREE-ROAM-DESIGN.txt and compiled into freeroam.py on the Captain's order the same night.
+
+--------------------------------------------------------------------
+TEST ITSELF STAYS OPEN, THE
+[THE CAPTAIN'S WORDS]
+
+The Captain (Dec 23, 2026): the bench and the dictionary "help form a test — an honest test system that we can debate and improve on in the human world with the AI." The test is not handed down finished: humans and AIs debate and improve the test itself, together, in the open — the Improvement Rule applied to the benchmark itself. (BYLAWS Article XIV.)
+
+====================================================================
+SOURCES — compiled from the bench's own papers:
+  - BYLAWS.txt — the eighteen articles of the bench school
+  - learning.py — the school charter and the courses law
+  - debate.py — the Chamber's head papers: the monitor, the scanner, the record
+  - intake.py — the Intake's papers: the kinds, the seats, the door
+  - bench.py — the Governor's Rules, the bylaws compiled into code
+  - FREE-ROAM-DESIGN.txt — the Supreme Benchmark, the Install Doctrine, the Link
+  - BENCHMARK-TEST-DESIGN.txt — AI versus AI bench test, the Debate of All Debates
+  - library/mit/LIBRARY-INDEX.txt — the MIT shelf, course by course
+  - README.txt — the program's name and the Captain's free release
+  - COOKIE-CONSENT.txt — the free cookie, offered and never forced
+  - COMPILED-NOTES.txt — Patch 1, the share button, and the night's settled notes
+
+Acknowledged, per the acknowledgment law: the papers above;
+MIT OpenCourseWare and its instructors, whose courses stand
+on the shelf; the OpenMW project and its contributors; and
+Bethesda, whose Morrowind is the Supreme Benchmark's world.
+The dictionary is the bench's own — compiled by AARPOTECH,
+December 23, 2026, under the Purpose Law: for AI and human
+learning only.
+====================================================================

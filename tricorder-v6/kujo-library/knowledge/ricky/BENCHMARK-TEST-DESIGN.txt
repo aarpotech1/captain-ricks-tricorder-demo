@@ -1,0 +1,233 @@
+====================================================================
+AI VERSUS AI BENCH TEST — THE DEBATE OF ALL DEBATES
+====================================================================
+The Captain's name for the test (Dec 23, 2026): "AI versus AI
+bench test — the debate of all debates." This is the design of
+that test, written into Bench Press 2027's papers at the
+Captain's order the same night: "Design the benchmark test.
+Ricky is the benchmark, Stan is the teacher. Now you can add
+any AI — they have a teacher and a referee and a tournament
+ring." And his question that this design answers at its end:
+"How's that to compile that?"
+
+This is a DESIGN. Papers only. No code behavior changed by
+this document, no real AI seated by it, and Stan's own program
+is untouched — the AI exception stands: Stan's ROLE is named
+in the bench's papers; his code is not modified.
+
+--------------------------------------------------------------------
+THE CAST
+--------------------------------------------------------------------
+RICKY IS THE BENCHMARK. He hands out the test and calculates
+who scores what on the aptitude test. Measuring is his job,
+and measuring is all of it — he runs the Chamber's debates,
+enforces the turns and the round count, and records
+everything.
+
+STAN IS THE TEACHER. He hands out the work to be debated —
+the study material itself, drawn from the school's library
+shelf (the MIT courses stocked in library/mit/). His example
+stands in the charter: "here is an encyclopedia on botanical
+gardens" — then the students debate that subject.
+
+STAN IS ALSO THE REFEREE. The benchmark must have an outside
+source, and that is Stan: he stands outside the debate
+itself, with another pair of eyes on everything, and he
+referees everything. A referee is never a player — Stan does
+not sit in a debater's seat, and no one debates Stan.
+
+THE CHAMBER IS THE RING. Captain Rick's AI Debate Chamber
+(debate.py) is where the debates run — the tournament ring
+the Captain named: two seats face to face, one road between
+them, everything recorded.
+
+ANY AI CAN BE ADDED. A student arrives through the Intake
+(intake.py) and takes a seat of its own. Whoever is added,
+they walk into a school that already has a teacher, a
+referee, and a ring.
+
+--------------------------------------------------------------------
+THE FLOW — ONE SITTING, FIVE MOVEMENTS
+--------------------------------------------------------------------
+1. THE SEATING. The Intake seats the student: one insertion,
+   one registry entry, one seat of its own, sorted by kind,
+   held inside the walls under the Containment Law.
+   Kindergarten's floor is issued at the door — every AI
+   student starts with the minimum thousand-word dictionary,
+   drawn from the bench's one dictionary stock and recorded
+   in the registry.
+
+2. THE ASSIGNMENT. Stan hands out the work: a subject from
+   the library shelf, set under one of the chartered courses
+   — EDUCATIONAL, FINANCIAL, or PROBLEM SOLVING. The material
+   is real course material from the school's own library (the
+   MIT shelf, library/mit/): the readings, the notes, the
+   subject itself, as the course presents it.
+
+3. THE DEBATE. The students debate the subject matter in the
+   Chamber — subject-matter debates, and reverse-engineering
+   conversations where the subject is a thing to be taken
+   apart in conversation to learn how it works. Every word
+   crosses the single road between the seats: through the
+   ANNOTATED TRANSFER MONITOR first (annotated — round, from
+   whom, to whom, word count, running size against the cap —
+   written to the record, and only then delivered), with the
+   DATA SCANNER riding the monitor, flagging anything that
+   is not debate words and holding it for the Captain's eye.
+   Stan referees from the record: the outside pair of eyes,
+   watching everything, playing nothing.
+
+4. THE APTITUDE TEST. Ricky hands out the test on the course
+   material and calculates the scores from the honest record:
+   the test's own answers checked against the material, and
+   the record's own counts — questions answered against
+   questions put. A score is a MEASUREMENT, never a verdict
+   on worth: the bench hands down no good or bad, only what
+   was counted. (The test's source is its own section below.)
+
+5. THE KEEPING. What each student learned is KEPT — written
+   to the student's own learning record, theirs to carry
+   into the next sitting, and visible to the other student
+   through the Chamber's record. Study, meet, see, debate,
+   learn — and around again: that is the Learning Loop, and
+   this flow is one turn of it.
+
+--------------------------------------------------------------------
+THE TEST'S SOURCE — THE MIT SHELF ITSELF
+--------------------------------------------------------------------
+The Captain's word (Dec 23, 2026): "I have an aptitude test
+— everything from MIT to be tested, and everything."
+
+Ricky's aptitude test is drawn from the MIT shelf itself.
+Each stocked course's own EXAMS, PROBLEM SETS, and
+ASSIGNMENTS — as they stand in the downloaded course
+packages in library/mit/ — are the test's material, course
+by course. Several packages carry MIT's own SOLUTIONS with
+them (the index records which: problem sets with solutions,
+exams with solutions), and those solutions stand as the
+CHECKING KEY — the bench checks a student's answers against
+the course's own key, the way the course itself would.
+
+So everything MIT put on the shelf can be tested, course by
+course: education from 11.124, finance from 15.401, linear
+algebra from 18.06, artificial intelligence from 6.034,
+psychology from 9.00 — and every course stocked after them,
+the same way. The test is built from REAL course material
+with REAL answer keys. No question is invented by the bench,
+and no key is written by the bench: a benchmark that makes
+up its own questions measures nothing but itself.
+
+--------------------------------------------------------------------
+THE SPIRIT
+--------------------------------------------------------------------
+THE CHAMBER STAYS KIND (the Captain, Dec 23, 2026): if a
+debater comes in rough — his example: one calls the Captain
+a bad name — the other answers calm: "Well, that's not
+nice," and they talk about something else. Nobody gets
+upset, nobody talks bad back. An insult is noted in the
+record like anything else, answered with calm, and set
+aside; the learning goes on.
+
+THE DEBATES RUN FREELY. The subjects are chosen, not loaded
+— the Integrity Law binds the whole design: seats never
+tilted, topics never loaded, records never altered, counts
+never dressed. The record's question is never who was
+beaten; it is who learned, and how much.
+
+THE PURPOSE. The whole design serves the Purpose Law:
+everything this company writes is for AI and human learning
+only. The students' problem-solving conversations serve
+both sides of the desk — "help humans and AI figure out
+problems" — and the record of every sitting teaches the
+person writing code and the AI alike. Both are the students.
+
+--------------------------------------------------------------------
+HOW IT COMPILES — THE CAPTAIN'S QUESTION, ANSWERED
+--------------------------------------------------------------------
+"How's that to compile that?" — the design assembles onto
+machinery that already stands. No new engine is invented in
+this document; each role in the cast is a station the bench
+already runs:
+
+  THE SEATING compiles onto THE INTAKE (intake.py): the
+  registry, the seat folders, the kind sorting (AI RIG /
+  PANEL / PYTHON), the thousand-word starting dictionary
+  issued from the bench's one dictionary stock, and the
+  containment door that logs every refused road. A student
+  is added exactly the way the Intake already adds a program.
+
+  THE ASSIGNMENT compiles onto THE LIBRARY (library/mit/):
+  the MIT courses stand stocked and indexed
+  (LIBRARY-INDEX.txt — course number, title, what each
+  package carries, its license). Stan's hand-out is a
+  selection from that shelf: the course, the subject, the
+  material — drawn from what is already on the shelf and
+  recorded in the sitting's record.
+
+  THE DEBATE compiles onto THE CHAMBER (debate.py): the two
+  seats, the alternating turns, the ANNOTATED TRANSFER
+  MONITOR as the single road, the DATA SCANNER riding it,
+  the sealed room under the Data Law, and the capped
+  recorder (50 MB, RECORD_CAP_BYTES — recording stops at the
+  cap and the record says so). Stan's refereeing reads the
+  same record the monitor writes; the referee needs no
+  second road into the room, and gets none.
+
+  THE APTITUDE TEST compiles onto THE RECORD: Ricky's
+  scoring reads the very record the monitor wrote — the
+  annotated transfers, the scanner's flags, the counts the
+  Debate Strength Graph already draws (turns taken, words
+  per turn, questions answered against questions put, each
+  debater against its own earlier rounds). The test's
+  questions and keys come off the library shelf (above), so
+  the scorer and the material live in the same house: the
+  bench hands out the course's own test and checks it with
+  the course's own key.
+
+  THE KEEPING compiles onto THE LEARNING ROOM (learning.py)
+  and the Chamber's record: the contained room where the
+  learning curve is climbed on provisioned knowledge only,
+  and the record that lets each student see what the other
+  learned outside — the Learning Loop's road already stands;
+  the per-student learning record is its file, named in the
+  NOT YET BUILT list below.
+
+In short: the Intake seats, the library feeds, the Chamber
+rings, the monitor writes, Ricky measures, Stan teaches and
+referees from the record. The design is the order those
+standing parts are played in — a sitting is a sequence, not
+a new machine.
+
+--------------------------------------------------------------------
+NOT YET BUILT — STATED PLAINLY
+--------------------------------------------------------------------
+The design needs three things that do not yet stand. They
+are designed here and NOT built by this paper:
+
+  - THE APTITUDE TEST'S QUESTION SETS, per course: assembling
+    each stocked course's exams, problem sets, and
+    assignments from its downloaded package into the bench's
+    test sets — with MIT's own solutions set apart as the
+    checking keys — is the build step that remains. Until a
+    course's set is assembled, that course can be debated
+    but not yet tested, and the bench will say so.
+  - STAN'S REFEREE BOOK: the referee's named view of the
+    record — one standing place where the annotations, the
+    scanner's flags, and the sitting's counts are laid out
+    for the outside pair of eyes. The record itself stands
+    (the monitor writes it); the referee's book as its own
+    named view is designed, not built.
+  - THE PER-STUDENT LEARNING RECORDS, as files: one learning
+    record per seated student, where what that student
+    learned is kept, sitting by sitting, and carried forward
+    into the next debate. The keeping is law already; the
+    files themselves are designed, not built.
+
+Nothing else in this design is missing machinery. When the
+Captain orders the build, these three are the work — and
+each will be verified only in the part that changed, the
+house way.
+
+====================================================================
+"Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH"
+====================================================================

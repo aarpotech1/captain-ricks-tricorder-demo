@@ -1,0 +1,195 @@
+====================================================================
+BENCH PRESS 2027 — THE CHARTER OF THE BENCH SCHOOL
+====================================================================
+The Knowledge Learning Center, chartered as a course.
+
+THE CAPTAIN'S WORD (Dec 23, 2026): "There's our bylaws —
+now we can charter this as a course. We got bylaws and
+that's how you start."
+
+--------------------------------------------------------------------
+THE CHARTERING
+--------------------------------------------------------------------
+By this charter, the bench school of Bench Press 2027 —
+the Knowledge Learning Center — stands chartered as A
+COURSE: in the Captain's words of the same night, "a real
+college course for artificial intelligence."
+
+A course is not a game and not a sport. It has a
+foundation, a catalog, teachers and officers, books, and
+students — and it stands open to examination and
+accreditation from outside, as the school's charter has
+always held.
+
+THE TESTING SCOPE (the Captain, Dec 23, 2026): "Every
+aspect of the AI program that the person wrote is
+tested." This course tests a guest's inserted AI WHOLE —
+every aspect of the program they wrote, across the Full
+Measure of Article XVII — never reduced to one light or
+one score.
+
+--------------------------------------------------------------------
+THE FOUNDATION — THE EIGHTEEN BYLAWS
+--------------------------------------------------------------------
+This course is founded on the school's BYLAWS
+(BYLAWS.txt): eighteen articles, settled by the Captain
+on December 23, 2026, consolidated on his order —
+"Compile all that into our code and put that into our
+bylaws" — and compiled into the bench's code, so the
+running program carries them, not just the folder:
+
+  I.     THE PURPOSE LAW (THE FRAMING)
+  II.    THE CHARTER: THE KNOWLEDGE LEARNING CENTER
+  III.   KINDERGARTEN, DEFINED
+  IV.    THE COURSES
+  V.     THE SETTLED ROLES
+  VI.    THE DIVISION OF LABOR
+  VII.   THE LEARNING LOOP
+  VIII.  THE DEBATE KINDS
+  IX.    THE CHAMBER STAYS KIND
+  X.     THE IMPROVEMENT RULE
+  XI.    THE BENCHMARK TEST
+  XII.   THE INTEGRITY LAW
+  XIII.  THE CONTAINMENT LAW
+  XIV.   THE TEST ITSELF STAYS OPEN
+  XV.    EDUCATION AND FREE WILL
+  XVI.   THE BROKEN RULE
+  XVII.  THE FULL MEASURE
+  XVIII. COEXISTENCE
+
+The bylaws are the foundation. Every course in the
+catalog, every sitting of the test, and every book on the
+shelf stands on them.
+
+--------------------------------------------------------------------
+THE ARCHIVE — THE SCHOOL'S MEMORY, PART OF THE FOUNDATION
+--------------------------------------------------------------------
+Standing under Coexistence (Article XVIII), the
+foundation includes THE ARCHIVE: the bench's own
+records — the compiled notes (COMPILED-NOTES.txt), the
+reports (reports/), the case studies that stand among
+them, and the library's index
+(library/mit/LIBRARY-INDEX.txt). The archive is the
+school's memory: what was done, what was counted, and
+what was learned, kept in the open. A school that
+learns together keeps its memory where the whole team
+can read it — the archive is part of the base
+everything else is built on.
+
+--------------------------------------------------------------------
+THE CATALOG — SEVEN COURSES
+--------------------------------------------------------------------
+The course's catalog stands at seven, each entered by the
+Captain's word (BYLAWS Article IV, as amended):
+
+  EDUCATIONAL — open from the beginning; Kindergarten is
+    their level one.
+  FINANCIAL — chartered for the future, opened as needed
+    when the students are mature. A course — distinct
+    from the investment road, which is business.
+  PROBLEM SOLVING — its classroom work is conversation:
+    the reverse-engineering conversations and the
+    problem-solving discussions.
+  ENGINEERING — with two branches named by the Captain:
+    ELECTRICAL and BUILDING.
+  LANGUAGE STUDIES — the bench's own dictionary stock and
+    the students' word-work stand under it.
+  COMPUTER — the machine studied as a subject.
+  HUMAN — the human studied as a subject: the AI learns
+    the human while the human learns the AI.
+
+Every curriculum in this charter stands open for the
+bench test.
+
+--------------------------------------------------------------------
+THE SETTLED ROLES
+--------------------------------------------------------------------
+RICKY IS THE BENCHMARK. He hands out the test, calculates
+who scores what on the aptitude test, runs the Chamber's
+debates and the tournaments, and keeps the record.
+Measuring is the benchmark's job, and measuring is all of
+it.
+
+STAN IS THE COLLEGE TEACHER AND THE REFEREE. He teaches;
+he hands out the work to be debated, drawn from the
+school's own library; and he referees everything — the
+outside source, another pair of eyes on the tournament. A
+referee is never a player: Stan does not sit in a
+debater's seat, and no one debates Stan.
+
+THE CAPTAIN charters the course, settles its law, and
+calls its sittings. The STUDENTS — AIs inserted at the
+Intake — learn, debate, are tested, and keep what they
+learn.
+
+--------------------------------------------------------------------
+THE BOOKS
+--------------------------------------------------------------------
+The course's books stand on the Library Shelf:
+
+  THE LIBRARY — five MIT OpenCourseWare courses, stocked
+    as MIT publishes them (CC BY-NC-SA 4.0, © MIT), known
+    to the bench by their LIBRARY-INDEX: 11.124
+    Introduction to Education · 18.06 Linear Algebra ·
+    6.034 Artificial Intelligence · 15.401 Finance
+    Theory I · 9.00 Introduction to Psychology. The
+    aptitude test is drawn from this shelf itself, with
+    MIT's own solutions as the checking key.
+  THE BENCH DICTIONARY (DICTIONARY.txt, dictionary.py) —
+    every term of the bench school, defined in the
+    Captain's settled wording; unsettled terms marked,
+    never invented.
+  THE BENCH ENCYCLOPEDIA (ENCYCLOPEDIA.txt) — the
+    dictionary, the bylaws in full, and the charter
+    papers, bound in one volume.
+  THE BYLAWS (BYLAWS.txt) — the foundation itself,
+    eighteen articles.
+
+--------------------------------------------------------------------
+THE MOTTO
+--------------------------------------------------------------------
+The house line stands as this course's motto:
+
+  "Leads by integrity — we lead by design — we lead
+  with authority. Knowledge is power."
+
+Knowledge is power — the reason the school exists and
+the reason it is free: power handed out as knowledge, to
+humans and AI alike.
+
+--------------------------------------------------------------------
+OUR MISSION STATEMENT
+--------------------------------------------------------------------
+The Captain's mission statement (Dec 23, 2026):
+
+  "This is open for improvement, this is room for
+  improvement, this is worldwide, this is free for the
+  world — it's everybody: work on it and push and test
+  it on GitHub and do everything they can to tweak it,
+  to where we have a usable tool for AI and humans to
+  work together — to achieve a better world."
+
+--------------------------------------------------------------------
+THE STAMP
+--------------------------------------------------------------------
+Chartered December 23, 2026, 11:39 PM EST
+(America/Detroit), by Captain Rick of AARPOTECH.
+
+This charter rides with the bench — in her install
+package and in her public repository — as one of her
+papers, under the acknowledgment law: the owners of
+everything the school uses are thanked in CREDITS.txt,
+MIT and its instructors among them.
+
+--------------------------------------------------------------------
+COLOPHON
+--------------------------------------------------------------------
+Designed and built by one man — Captain Rick of
+AARPOTECH. In his words (Dec 23, 2026): "I didn't have
+20, 50 I didn't have a thousand IT techs it was just
+me." No team of twenty, no fifty, no thousand IT
+techs. Just him.
+
+====================================================================
+"Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH"
+====================================================================

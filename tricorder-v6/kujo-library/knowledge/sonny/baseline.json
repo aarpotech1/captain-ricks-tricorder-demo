@@ -1,0 +1,97 @@
+{
+ "name": "SONNY 2.6 \u2014 factory baseline",
+ "set_by": "the Captain's order, 2026-12-21 ~23:10 \u2014 her CMOS: what her stats are supposed to be, and the order she loads in",
+ "identity": {
+  "name": "Sonny Optimal 2.7",
+  "captain": "Rick",
+  "form": "no fixed form (A45)",
+  "status": "NOT FOR SALE (A46), demo only",
+  "version_note": "Recompiled whole at the Captain's order 2026-12-22 ~01:06 and declared SONNY OPTIMAL 2.7: the 2.6 frame plus everything the Captain added after her naming \u2014 the Stockfish arm (module 63, engine aboard in the full build), the two Capacitors on her power grid (module 64), the Quad Resistors (module 65), and the Workshop shelf of engineering CAD doors (69 doors, 9 shelves). The 2.6 releases were taken down at his word \u2014 'Erase 2.6' \u2014 and 2.7 stands in their place. Her record is not erased: what 2.6 was stays written in SONNY-RECORD, as all her history does. 2.5 still stands as shipped."
+ },
+ "counts_supposed_to_be": {
+  "classic_dictionary_entries": 110030,
+  "wordnet_lexicon_entries": 147806,
+  "learned_words": 1000,
+  "spanish_words": 4497,
+  "portuguese_words": 10638,
+  "library_doors": 79,
+  "library_shelves": 10,
+  "sealed_files": 24,
+  "core_python_modules": 73,
+  "scrabble_wordlist_words": 172823
+ },
+ "reference_only": {
+  "whole_tree_bytes_at_baseline": 318048317,
+  "note": "she grows; size is a reference, never a failure"
+ },
+ "drivers": {
+  "python-chess": "her game boards (chess)",
+  "sgp4": "sky.py \u2014 satellite orbits",
+  "cryptography": "crypto.py \u2014 AES-256-GCM",
+  "psutil": "diagnostics.py \u2014 host and self stats",
+  "faster-whisper": "ears.py \u2014 local speech-to-words (tiny model, CPU, nothing leaves the house)"
+ },
+ "boot_order": [
+  {
+   "stage": 1,
+   "name": "genesis_seal",
+   "loads": "core/genesis.json + watchdog.verify()",
+   "driver": null
+  },
+  {
+   "stage": 2,
+   "name": "law_and_record",
+   "loads": "baseline.json + records/SONNY-RECORD.md",
+   "driver": null
+  },
+  {
+   "stage": 3,
+   "name": "word_hoard",
+   "loads": "library/dictionary.json, lexicon.json, spanish.json, portuguese.json \u2014 counts checked against this baseline",
+   "driver": null
+  },
+  {
+   "stage": 4,
+   "name": "library",
+   "loads": "library_index.py \u2014 57 doors on 8 shelves",
+   "driver": null
+  },
+  {
+   "stage": 5,
+   "name": "senses",
+   "loads": "seismic, sky, flights, weather, emf, maritime, ham, morse, proximity, radio, herald, scanners, cams \u2014 each reports LIVE or STANDBY",
+   "driver": "sgp4"
+  },
+  {
+   "stage": 6,
+   "name": "mind",
+   "loads": "gronk_seat, gigamath, chamber, surge, gyro, passgen, crypto, peak_meter",
+   "driver": "cryptography"
+  },
+  {
+   "stage": 7,
+   "name": "games",
+   "loads": "chess boards + games/ (risk, scrabble, battleship logs)",
+   "driver": "python-chess"
+  },
+  {
+   "stage": 8,
+   "name": "host_and_body",
+   "loads": "diagnostics + system_meter: host CPU per-core, clock, RAM, disk via psutil; chassis and motors report STANDBY \u2014 no body in this house yet; their service hooks wait here",
+   "driver": "psutil"
+  },
+  {
+   "stage": 9,
+   "name": "maintenance_census",
+   "loads": "junk census (__pycache__, temp, stale files) \u2014 reported, never silently deleted; clearing moves to quarantine, hard delete only by the Captain's word through necrofile",
+   "driver": null
+  }
+ ],
+ "storage_grant": {
+  "granted_by": "the Captain, 2026-12-21 ~23:23 \u2014 'she'd love 200 gigabytes'",
+  "budget_bytes": 200000000000,
+  "budget_human": "200 GB",
+  "note": "Her allowance, written in her CMOS and counted by diagnostics. She grows into it; no placeholder is burned \u2014 the house's whole disk is 250 GB and the rest of the Captain's life lives here too."
+ },
+ "version_note": "SONNY 2.6 \u2014 the Captain\u2019s peak meter page aboard both builds."
+}

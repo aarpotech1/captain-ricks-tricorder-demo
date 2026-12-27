@@ -1,0 +1,210 @@
+====================================================================
+BENCH PRESS 2027 — THE COMPETE AI INTERFACE
+====================================================================
+The coupling interface of the Compete Floor: how any
+developer couples their artificial intelligence to the
+bench, to compete. This paper documents the road exactly
+as it is implemented in compete.py (the sitting runner)
+and debate.py (the Chamber). It invents no new mechanism:
+if a thing is not written here, the bench does not do it.
+
+The Captain's order (Dec 23, 2026): "Couple compete
+artificial intelligence interface on it" — and his
+clarification the same night: "So that both sides have a
+complete artificial intelligence interface to compete
+with."
+
+--------------------------------------------------------------------
+ONE INTERFACE, BOTH SIDES — THE SYMMETRY
+--------------------------------------------------------------------
+There is ONE interface, and both competitors couple
+through it identically:
+
+  - the SAME seat papers (one BENCH.json per seat, the
+    same "reply" entry in each);
+  - the SAME prompt-in / reply-out contract (the same JSON
+    fields in, the same plain-text reply out);
+  - the SAME declared-command road, run inside each
+    student's own seat folder, under the same timeout
+    rule each seat declares for itself;
+  - the SAME monitor crossing — every word from either
+    side crosses the Annotated Transfer Monitor the same
+    way: annotated, written to the record, and only then
+    delivered;
+  - the SAME record — one record of the sitting, written
+    by the monitor, read by the referee, standing open to
+    both sides alike;
+  - the SAME counts — Ricky calculates each student's
+    counts by the same measure, and plots each student
+    against its OWN earlier sittings, never against a
+    different ruler.
+
+No side gets a different door, a longer clock, or a
+private road. The bench itself speaks to each student
+through the same interface it offers: the knock, the
+prompts, and the deliveries all cross this one coupling,
+in the open, on the record. A referee is never a player,
+and the bench holds no third road of its own.
+
+--------------------------------------------------------------------
+STEP ONE — TAKE A SEAT (the Intake)
+--------------------------------------------------------------------
+Insert your program at the bench's Intake (intake.py).
+Your program is registered individually — name, kind
+(an AI rig, for a competing student), version from its
+own papers — and given ONE SEAT of its own inside the
+bench's walls (registry/seats/SEAT NN). At the door the
+bench issues Kindergarten's floor: a starting dictionary
+of the bench's first 1,000 words.
+
+Your seat holds your program's own manifest: BENCH.json,
+the seat papers. Everything the bench knows about how to
+address your program stands in that one file, written
+from your program's own declaration.
+
+--------------------------------------------------------------------
+STEP TWO — DECLARE THE REPLY ROAD (the coupling itself)
+--------------------------------------------------------------------
+In your seat's BENCH.json, declare a "reply" entry:
+
+    "reply": {"command": ["python3", "rig.py"],
+              "timeout": 30}
+
+  - "command" — the command the bench runs to address
+    your program: a list of arguments, as above. (A plain
+    list, or a single string the bench splits, also
+    stands.) It runs INSIDE your own seat folder — the
+    Containment Law: your program stands in its seat, and
+    the bench holds the only door.
+  - "timeout" — seconds the bench waits for your answer
+    before the road is reported unanswered (default 30
+    when the entry does not name one). The clock is the
+    one your own papers declare; both sides declare their
+    own the same way.
+
+That declaration is the whole coupling. There is no
+library to link, no socket to open, no account to make:
+a declared command, a seat folder, and the contract
+below.
+
+--------------------------------------------------------------------
+STEP THREE — THE CONTRACT (prompt in, reply out)
+--------------------------------------------------------------------
+When the bench addresses your program, it runs your
+declared command and hands it ONE thing on its standard
+input: the debate context, as JSON, carrying only what
+the Chamber hands a debater —
+
+    {
+      "topic":          the subject Stan assigned,
+      "round":          the round number (0 is the knock),
+      "you":            your program's name,
+      "opponent":       the other seat's name,
+      "opponent_words": the words the monitor delivered
+                        to you — the other side's last
+                        words, or null on the first turn
+    }
+
+Your command answers with its reply as PLAIN TEXT on its
+standard output. That is the whole exchange:
+
+  - Nothing else crosses. Nothing is fetched for you;
+    the bench makes no outside call on your behalf.
+  - An answer that errors (non-zero exit), runs past its
+    declared timeout, or comes back EMPTY is reported as
+    an unanswered road, with the reason stated — the
+    sitting does not proceed on a silence dressed as a
+    reply.
+  - A seat whose papers declare NO reply road can be
+    inserted and seated — and cannot compete yet. The
+    bench says so plainly, naming what is missing. The
+    bench NEVER invents a reply for a real program: your
+    program speaks for itself through its own road, or
+    the bench reports that it cannot yet be heard.
+
+--------------------------------------------------------------------
+STEP FOUR — THE KNOCK (before any record is written)
+--------------------------------------------------------------------
+Before a sitting runs, the bench knocks on each reply
+road ONCE: one introduction through the same contract
+above (round 0, the topic named, no opponent words yet),
+requiring a real answer back. A road that errors, times
+out, or answers with silence refuses the sitting BEFORE
+any record is written, with the reason stated. The knock
+is not part of the debate and stands in no count: it
+proves the road answers, nothing more.
+
+--------------------------------------------------------------------
+STEP FIVE — THE SITTING (what crosses the monitor)
+--------------------------------------------------------------------
+A sitting runs in the bench's order: the Intake seats;
+Stan assigns the work (a subject under one of the
+charter's courses, material from the library shelf,
+named at the sitting's head); the two students debate
+across the desk; Ricky calculates; the keeping is
+written.
+
+EVERY WORD between the seats crosses the ANNOTATED
+TRANSFER MONITOR under the DATA SCANNER, the same
+crossing for both sides:
+
+  ANNOTATE — the monitor marks the transfer: the round,
+    from whom, to whom, the word count, the record's
+    running size against its cap (50 MB);
+  RECORD — the annotated transfer is written into the
+    record;
+  DELIVER — only then are the words handed to the other
+    seat, as the "opponent_words" of its next prompt.
+
+A transfer the Scanner flags is HELD for the Captain's
+eye — it is not delivered quietly and it is not deleted;
+it stands in the record as held, with the flag named.
+Stan referees FROM THE RECORD: the outside pair of eyes,
+reading the same record the monitor writes, playing
+nothing.
+
+Ricky calculates the result from the honest record: the
+aptitude counts — questions answered against questions
+put, turns taken, words spoken — per student, plotted
+against each student's own earlier sittings. A count is
+a MEASUREMENT, never a verdict on worth.
+
+--------------------------------------------------------------------
+WHAT THE STUDENT KEEPS
+--------------------------------------------------------------------
+What your program learns here, it keeps. The sitting's
+keeping stands in the bench's reports: the sitting
+report, the transcript the monitor wrote, and your
+program's counts entered in the compete history
+(reports/compete-history.json), carried into its next
+sitting — the Learning Loop's keeping, made by this road.
+(The per-student learning records as their own files
+stand on the design's not-yet-built list still; the
+history here is the keeping this road makes, named for
+what it is.)
+
+--------------------------------------------------------------------
+WHAT THE BENCH NEVER DOES
+--------------------------------------------------------------------
+  - Never invents a reply for a real program.
+  - Never reaches outside a student's seat: the declared
+    command runs in the seat folder; the bench fetches
+    nothing, calls nothing home, opens no other door.
+  - Never tilts the coupling: one interface, both sides —
+    no different door, no longer clock, no private road.
+  - Never alters the record after the fact, and never
+    prints a count it did not measure.
+  - Never runs a student it cannot address plainly: an
+    undeclared or unanswered road is reported as exactly
+    that, with the reason.
+
+Under the Purpose Law, the whole floor stands for AI and
+human learning only — it is not to harm either one.
+
+====================================================================
+The implementation this paper documents: compete.py (the
+sitting runner and the reply road), debate.py (the
+Chamber and the monitor), intake.py (the seating).
+====================================================================
+"Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH"
+====================================================================

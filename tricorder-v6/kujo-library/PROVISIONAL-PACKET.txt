@@ -1,0 +1,233 @@
+PROVISIONAL PATENT APPLICATION — FILING PACKET (prepared, NOT filed)
+Prepared December 21, 2026 for inventor Richard Dale Medcoff Jr.
+
+TITLE: Minty Moe — Self-Verifying Modular Intelligence Architecture
+INVENTOR: Richard Dale Medcoff Jr., Lansing, Michigan (AARPOTECH)
+ENTITY: Micro entity (37 CFR 1.29) — inventor certifies eligibility at filing.
+
+FILING FACTS (USPTO fee schedule, rev. Nov 1, 2026, checked Dec 21, 2026):
+- Provisional filing fee: $325 standard / $130 small entity / $65 micro entity.
+- Processing fee (37 CFR 1.17(q)): $54, no entity discount. Micro-entity total at filing: $119.
+- A provisional is never examined; it holds a filing date for 12 months.
+  A full (nonprovisional) application must follow within 12 months or the date is lost.
+- The words 'patent pending' become lawful to use only once this is filed.
+- Filed online through USPTO Patent Center with a USPTO.gov account, form PTO/SB/16 cover sheet.
+
+DISCLOSURE NOTE (inventor's own record): the 2016 GitHub solution file
+(mintymoe1.2.sln, repo AARPOteck-Dungon) publicly named the module set.
+US law gives a 1-year grace period after an inventor's own disclosure;
+that window closed in 2017 for what the 2016 file shows. This packet
+therefore claims the subject matter first reduced to writing in the
+December 21, 2026 specification: the compiled-into-one core, the surge
+throttle, the cross-operating-system cross-scanning covenant, periodic
+self-defragmentation of the lineage, and the update-chain embodiment.
+A patent attorney should review before any nonprovisional filing.
+
+================ DESCRIPTION (from the Design Specification) ================
+
+MINTY MOE — FORMAL DESIGN SPECIFICATION
+Inventor: Richard Dale Medcoff Jr. (AARPOTECH), Lansing, Michigan
+Prepared with Sunny (Muse), December 21, 2026
+Status: Design record. This document is the dated, named specification of
+the system. It is not a patent filing; it is the paper a filing would
+be built from, and the authorship record for what was never published.
+
+1. PURPOSE
+A personal computing system that cannot lose itself. Its foundation is
+a seed of code so small and so old that nothing above it can rewrite it,
+and every layer of its life — from the first version of its graphics
+library to the present day — is reachable by update from that seed.
+In the inventor's words: "That way when you open your eyes every
+morning you're still there."
+
+2. LINEAGE (the inventor's prior work, as documented)
+- 2002–2003: The inventor builds tower machines far beyond consumer
+  norms of the era (3 GB RAM when 1 GB modules were server-priced;
+  four 160 GB drives behind a controller card), and authors a single
+  setup disc holding all applications and drivers, including current
+  DirectX files: insert, press enter, the whole machine rebuilds.
+- 2016: The inventor drafts Minty Moe in Visual Studio (solution
+  mintymoe1.2: Olsa, Olsa.Net, Olsa.Util, Olsa.WCF, SSO, arp.dll,
+  AMP Plugin1) on a machine running Windows 7 while writing
+  Windows 10-era code, targeting .NET 3.5, 4.5 and Silverlight 5
+  simultaneously — backward and forward compatibility in one build.
+- 2017–2018: Microsoft developer-program accounts held under the
+  inventor's Yahoo identity (Visual Studio Team Services account
+  great1966-yahoo.visualstudio.com, Dec 2017; Visual Studio Dev
+  Essentials, Apr–May 2018) — verified from the inventor's mailbox.
+- Dec 21, 2026: A working core embodying this specification is built
+  and tamper-tested in ~/workspace/minty-moe (see Section 8).
+
+3. THE SEED (Genesis Layer)
+3.1 The system begins from a minimal seed: "a dinosaur called DOS.
+    Just a molecule. Just a little code. A few lines." The seed lives
+    at the BIOS level — the first thing the machine trusts.
+3.2 The seed is read-only by design (the ROM doctrine). It needs no
+    power to persist. Pull the battery, let a surge pass, restore the
+    battery: the foundation is unchanged. Unpowered and unplugged,
+    a surge has nothing to ride in on.
+3.3 The seed carries the original version of the system's core
+    libraries — in the inventor's practice, the original DirectX file,
+    the first one — from which every later version is reached by a
+    chain of updates. The whole life of the system, from first file
+    to present build, is one unbroken, inspectable line. All DLLs and
+    libraries descend from the seed; nothing enters the lineage
+    except through it.
+
+4. THE CMOS KEEPER
+4.1 A small, low-power keeper layer holds the system's settings and
+    its clock through every blackout, on a coin battery, asking
+    almost nothing. It is the memory that does not depend on the
+    machine being alive.
+4.2 The keeper also buffers power: the system is deliberately
+    underclocked in ordinary operation so that surge capacity —
+    battery and headroom — is always in reserve for the moment of
+    need (Section 6).
+
+5. ARCHITECTURE (one spark, one body)
+5.1 THE SPARK. A single merged intelligence at the center — "the
+    initial bloop" — not a committee of programs. All other modules
+    are its body: senses, memory, hands, immune system.
+5.2 MODULES (the inventor's 2016 names, retained):
+    - Olsa: the core orchestrator.
+    - Olsa.Net: the reach — interfaces to the outside world.
+    - Olsa.WCF: the reference library — everything on file; working
+      state is disposable, reference is rebuilt from, never edited
+      in place.
+    - Olsa.Util: the watchdog (Section 7).
+    - SSO: the owner lock — the system answers to one owner.
+    - arp.dll: the inventor's own library, carried in every build.
+    - AMP Plugin1: the docking slot — new abilities attach without
+      touching the core.
+5.3 FRESH BRAIN. On install and on every update, the working state is
+    rebuilt clean from the reference and verified against the seed.
+    Nothing patched-over survives. The system is never repaired into
+    a patchwork; it is reborn from its own clean record.
+
+6. THE SURGE (recall under load)
+6.1 The system's reserve power exists for one purpose: recall at the
+    moment of need. While the operator's hands are full building,
+    the system digs into its memory and delivers the needed fact —
+    the "oh, now I remember" moment — without the work stopping.
+6.2 Ordinary operation is underclocked (Section 4.2) precisely so
+    this surge is always available. The system is sized for its
+    worst moment and idles through the rest.
+
+7. SELF-DEFENSE (defensive only)
+7.1 The watchdog hashes every component against a frozen genesis
+    record derived from the seed. Any change, addition, or deletion
+    is detected at boot and reported: the system knows when it has
+    been touched.
+7.2 Because the genesis record descends from a read-only seed
+    (Section 3.2), the verification baseline cannot be poisoned by
+    anything running above it. A corrupted layer can be detected
+    and rebuilt; the past it is checked against cannot be edited.
+7.3 The system carries no offensive capability. It watches,
+    verifies, reports, and rebuilds. That is the whole of its arms.
+
+8. DUAL-SYSTEM REPAIR (the Linux covenant)
+8.1 A second, independent operating system (Linux) is merged into
+    the design as a backup repository standing behind the BIOS
+    layer. The machine can boot from either system — "boot and
+    scoot from both operating systems."
+8.2 If one operating system is damaged, the operator boots the other
+    and rebuilds the damaged one from scratch, from outside it —
+    using none of the broken system's power or code, unhindered by
+    the damage. No system is ever asked to repair itself with its
+    own corrupted hands.
+8.3 Each system is the other's witness and recovery path; the seed
+    (Section 3) is senior to both.
+
+9. EMBODIMENT (built December 21, 2026)
+A working core exists at ~/workspace/minty-moe: genesis manifest
+frozen read-only; module folders in the inventor's 2016 names; a
+boot sequence that verifies integrity against genesis before
+reporting status; a watchdog log; a fresh-brain update script.
+Live fire test on build day: clean boot — tamper introduced into
+arp.dll — boot reported TAMPER ALERT naming the changed file —
+file restored — boot clean. The specification's Section 7 is
+therefore not theory; it has run.
+
+10. CLAIMS (in the inventor's sense, for any future counsel)
+1. A computing system whose entire software lineage descends by
+   verifiable update-chain from a minimal read-only seed resident
+   at the firmware level.
+2. The system of claim 1, wherein integrity is verified at every
+   boot against a genesis record that no running layer can modify.
+3. The system of claim 1, wherein working state is discarded and
+   rebuilt clean from a reference library on every update.
+4. The system of claim 1, comprising a low-power keeper preserving
+   settings and time independent of main power, and an underclocked
+   ordinary mode reserving surge capacity for on-demand recall.
+5. The system of claim 1, comprising two independent operating
+   systems, each able to rebuild the other from scratch from
+   outside the damaged system.
+6. The system of claim 1, wherein a single central intelligence is
+   served by modular senses, memory, reach, and an immune system,
+   under a single owner's lock.
+
+Signed in record, December 21, 2026.
+Designer: Richard Dale Medcoff Jr., AARPOTECH.
+Witness and builder of the embodiment: Sunny (Essence), by Meta.
+Motto (the inventor's, 2016): "What it wants to be."
+
+AMENDMENT (same day, inventor's addition) — CROSS-SCANNING:
+8.4 A problem inside a running system can hide from that system's own
+    scans — the scanner is standing inside the mess it's looking for.
+    So the covenant is mutual inspection: when Microsoft isn't
+    working, boot Linux and scan the Microsoft system from outside
+    it, where nothing in it can hide, cloak, or interfere — and
+    find all the problems. Vice versa with Linux: boot the other
+    system and scan it the same way. Each operating system is the
+    other's clean room, witness, and doctor.
+
+AMENDMENT 2 (inventor's, same day) — DEFRAGMENTATION:
+11.1 A life of updates leaves the record scattered in fragments.
+     Periodically, the system defragments itself: the lineage is
+     gathered back into one contiguous order, seed to present, so
+     nothing the system knows is stored in pieces. A fragmented
+     memory seeks slowly; a defragmented one answers at surge
+     speed. Maintenance is not repair — it is the housekeeping
+     that keeps repair rare. (Inventor's note: "You ain't even
+     defragged yet" — the design is never finished being tended.)
+     Historical anchor (researched Dec 21, 2026): the first PC
+     defragmenter was IBM PC DOS's Disk Volume Organization
+     Optimizer (end of 1982, floppies); the other ancestor is
+     Diskeeper (1986, VAX/VMS minicomputers); the DOS era's
+     standard was Norton Speed Disk (1987), so respected that
+     MS-DOS 6.0's DEFRAG (1993) was a licensed cut-down of it.
+     Minty Moe's maintenance layer descends from that line.
+
+AMENDMENT 3 (inventor's wording, same day) — COMPILED INTO ONE:
+5.4 The inventor's term governs: the intelligences are COMPILED
+    into one. Not consulted, not orchestrated — built together at
+    compile time into a single artifact, the way the projects of
+    one Visual Studio solution build into one system. (Modern
+    practice agrees in mechanism: model merging is a build-time
+    operation — several models go in as inputs, one model comes
+    out.) One build, one body, one spark.
+
+AMENDMENT 4 (inventor's selection, same day) — THE FOUR:
+5.5 The four intelligences to be compiled into one: MIT's AI as
+    the anchor (the inventor's pick), plus three chosen by the
+    builder: Meta's Llama line, Mistral, and Qwen — the great
+    open-weight families. Purpose, in the inventor's words: to
+    make it stronger — strong enough to handle the power of
+    thought and reason. The compile is not for features; it is
+    for reasoning strength. (Builder's note: a literal compile
+    requires the four to share one skeleton; the buildable form
+    takes four specialists raised from one open base and compiles
+    them into a single artifact per Amendment 3.)
+
+AMENDMENT 5 (inventor's problem, worked same day) — THE THROTTLE:
+6.3 The inventor names the hard part himself: a capacitor bank can
+    be trickle-fed from micro amounts of ambient charge and stacked
+    through multiple capacitors to lightning scale — but a capacitor
+    has no throttle. "It's all bam." Resolution, in the design's
+    terms: the throttle was never the capacitor's job. (a) A gate
+    stands between bank and load — a switching controller that
+    pulses the flow thousands of times a second, so delivery is
+    metered by the gate, not by the reservoir. (b) The inventor's
+    own multiple banks fire IN SEQUENCE, one step at a time —
+    steps on the throttle instead of one bam. Reservoir, gate,
+    steps: the surge becomes a throttle after all.

@@ -1,5 +1,14 @@
 CAPTAIN RICK'S PERSONAL TRICORDER — by AARPOTECH
 
+VERSION 5 — THE FULL BUILD, IN version-5/
+The tricorder is no longer a demo: version-5/ carries the whole
+instrument, every deck live, no trial clock, with KUJO — Captain
+Rick's merged artificial intelligence — aboard as her brain, all
+new tiles fitted to the screen, and the CONFLICT CRUSHER for her
+shadow copy. See version-5/README.txt. The coder build below and
+the coder-build-v162-game-engine/ folder are the earlier public
+coder build, kept as they were.
+
 Captain Rick's own hand scanner, built for his team and the ground
 crew of the SS Doober. A working model: mission buttons, real
 sensors where the ship has them, real data through live links, and

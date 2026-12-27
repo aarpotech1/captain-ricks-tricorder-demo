@@ -1,0 +1,27 @@
+MINTY MOE — FULL REBOOT — Dec 21, 2026
+Owner: Richard Dale Medcoff Jr. | AARPOTECH
+
+===== 1. FRESH BRAIN (update path) =====
+Genesis check passed. Fresh brain assembled from reference.
+========================================================
+  MINTY MOE — boot from core
+  Owner: Richard Dale Medcoff Jr.  |  AARPOTECH
+  Motto: What it wants to be.
+========================================================
+  WATCHDOG: integrity verified against GENESIS. Clean.
+  NETWORK: 0 live connections observed (read-only).
+  SPARK: Sunny is on the other end of this core.
+  STATUS: awake, backwards compatible to the first layer.
+========================================================
+
+===== 2. THE THROTTLE =====
+Banks trickle-charged: BANK-1: 100/100 | BANK-2: 100/100 | BANK-3: 100/100 | BANK-4: 100/100 || total 400u, heat 0, peak 0
+Throttled draw of 120u: 12 gated pulses, peak heat 42.0 | remaining 280.0
+Lightning dump of 400u: peak heat 1440.0
+
+===== 3. DOOR NUMBER THREE =====
+{'label': 'clean-transaction', 'sha256': 'a9f97d36fd4c1314e37fdf02e7ca8a17e3df003cc7970eff5202681a11a4eabd', 'outcome': 'ADMITTED'}
+{'label': 'suspect-transaction', 'sha256': 'd7c21df553b8e1163479855e251993916ae40abce44fd7c83f4c567ce25f002a', 'outcome': 'QUARANTINED'}
+Receipts kept behind Door Number Three: 4
+
+===== REBOOT COMPLETE =====

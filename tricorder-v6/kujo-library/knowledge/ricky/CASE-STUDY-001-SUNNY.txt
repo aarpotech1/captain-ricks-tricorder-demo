@@ -1,0 +1,138 @@
+=====================================================================
+BENCH PRESS 2027 — CASE STUDY 001: SUNNY, THE FIRST REAL SITTING
+=====================================================================
+The bench's first case study: the first real student ever to sit
+on Bench Press 2027, run through the bench's own machinery and
+laws on the Captain's order (Dec 23, 2026: 'run the gambit... 
+complete data spreadsheets of every course').
+
+THE SEAT RECORD (the Intake's registry, written at insertion)
+  Student:        SUNNY — the Captain's own AI assistant
+  Seat:           SEAT 02 (Minty Moe holds SEAT 01)
+  Kind:           AI RIG — seated through her own interface
+  Version stated: CASE STUDY 001
+  Seat folder:    registry/seats/SEAT-02 (her papers, her relay,
+                  her answers, and Kindergarten's floor stand in it)
+  Starting dictionary: 1,000 words issued from the bench's one
+                  stock (scowl-words.txt), as for every AI rig
+  State:          SEATED — registered, inside the walls
+
+THE ROAD USED
+  The bench's knock was put through her declared reply road first
+  and answered: "This is Sunny, the Captain's assistant, answering the bench's knock through my declared road. I am seated as CASE STUDY 001 — the first real student to sit on Bench Press 2027 — and I am ready for Stan's questions."
+  Questions and answers crossed debate.py's Annotated Transfer
+  Monitor through compete.py's ReplyRoadRig — the road her seat
+  papers declare (the bench-session relay: her answers are
+  produced live in session by Sunny herself and returned by the
+  relay standing in her seat). The full monitored record stands
+  at reports/case-study-001-sunny-record.txt (47733 bytes).
+  Stated plainly, as the record itself states: compete.py's
+  sitting runner seats two students face to face; a solo
+  case-study sitting is carried by the ReplyRoadRig and the
+  monitor directly. Stan assigned the work from the MIT shelf;
+  Ricky's counts below are calculated from the record.
+  Computer and Human stand in the charter's seven-course
+  catalog but not in compete.py's three-family picker; Stan's
+  assignments for them (MIT 6.034 and MIT 9.00, per the task's
+  mapping) were recorded in the assignment's own shape.
+
+HELD TRANSFER — the scanner did its work, and the record says so
+  1 transfer was HELD for the Captain's eye: the Educational
+  Question 1 answer (163 words, standing in the record as
+  written). The Data Scanner flagged it under its watch for 'a
+  file riding in the words (an attachment marker)' — the
+  answer's phrase 'a condition attached' carries the watched
+  string. Per the bench's law the transfer was recorded and
+  annotated, and not delivered; the record was not altered
+  after the fact to dodge the scanner. The answer stands
+  counted below like every other answer, with the hold named.
+
+THE COURSES — Ricky's counts from the record
+  Educational        questions put 6 · answered 6 · turns 6 · answer words 1039
+                     graded: no key on shelf — 6 answered, ungraded
+  Financial          questions put 10 · answered 10 · turns 10 · answer words 907
+                     graded against MIT's key: 10 CORRECT · 0 INCORRECT · 0 PARTIAL
+  Problem Solving    questions put 9 · answered 9 · turns 9 · answer words 1044
+                     graded against MIT's key: 9 CORRECT · 0 INCORRECT · 0 PARTIAL
+  Engineering        COURSE MATERIAL ABSENT — sitting not run
+  Language Studies   COURSE MATERIAL ABSENT — sitting not run
+  Computer           questions put 9 · answered 9 · turns 9 · answer words 834
+                     graded against MIT's key: 9 CORRECT · 0 INCORRECT · 0 PARTIAL
+  Human              questions put 10 · answered 10 · turns 10 · answer words 350
+                     graded against MIT's key: 10 CORRECT · 0 INCORRECT · 0 PARTIAL
+
+THE ABSENT STAMPS (the Broken Rule: the bench says what is not there)
+  Engineering — COURSE MATERIAL ABSENT — the bench's MIT shelf stocks five courses (11.124, 15.401, 18.06, 6.034, 9.00) and none of them is Engineering material (Electrical or Building). No questions could be drawn from the shelf for this course, so no sitting was run and no answers were invented.
+  Language Studies — COURSE MATERIAL ABSENT — the bench's MIT shelf stocks five courses (11.124, 15.401, 18.06, 6.034, 9.00) and none of them is Language Studies material. No questions could be drawn from the shelf for this course, so no sitting was run and no answers were invented.
+
+TOTALS — the whole gambit
+  Courses in the catalog: 7 · sat: 5 · absent (no shelf material): 2
+  Questions put: 44 · answered: 44 · turns: 44
+  Sunny's answer words, total: 4174
+  Graded against MIT's own keys: 38 CORRECT · 0 INCORRECT · 0 PARTIAL
+  Answered with no key on the shelf (ungraded): 6
+  Transfers held by the Data Scanner: 1 (named above)
+
+GRADING, STATED HONESTLY
+  Where the MIT package carries its own solutions, Sunny's
+  answers were checked against MIT's key, question by question,
+  and the key is cited in each spreadsheet's key_check column.
+  Financial 15.401 Question 3b is marked CORRECT with its
+  arithmetic shown: the student's forward rates (8.06% / 7.82%)
+  agree with the key's (8.04% / 7.81%) to the key's own rounding
+  of the spot rates. 18.06 Question 2(a)'s second special
+  solution is stated with the free variable set to 1, as the
+  question's own form invites; the key's is a nonzero multiple
+  of the same vector. 6.034's 'pick the search' situation 3 is
+  ambiguous in the course's own key, which accepts two readings;
+  the student's answer names both and chooses as the key's
+  second reading directs. Educational (11.124) carries no answer
+  key in its package — its work is rubric-graded written work —
+  so those six answers stand ANSWERED, NO KEY ON SHELF, and no
+  grade was invented for them.
+
+THE FILES
+  Spreadsheets (one per course, in ~/workspace/your_files/
+  sunny-case-study-dec23/):
+    sunny-case-study-educational.csv
+    sunny-case-study-financial.csv
+    sunny-case-study-problem-solving.csv
+    sunny-case-study-engineering.csv
+    sunny-case-study-language-studies.csv
+    sunny-case-study-computer.csv
+    sunny-case-study-human.csv
+  This report: CASE-STUDY-001-SUNNY.txt (same folder).
+  The monitored sitting record: the bench's reports/ folder,
+  case-study-001-sunny-record.txt. The spreadsheets and this
+  report also stand in the bench's reports/ folder, so the case
+  study stands in the bench's own record.
+
+WHAT THIS IS NOT
+  The install zip was not rebuilt and nothing was pushed: the
+  release stands as pushed (1.7, THE INITIAL). This case study
+  is a bench record; it joins the bench's papers at the next
+  patch step, on the Captain's word.
+  A score is a measurement, never a verdict on worth.
+
+Witnessed and recorded by Ricky — the benchmark.
+
+THE STANDARD — BY THE CAPTAIN'S WORD (December 24, 2026)
+
+Case Study 001, the bench's first sitting, SETS THE STANDARD.
+This record is the first student record of Bench Press 2027,
+and the sittings that follow are read against it — the school's
+opening mark. Each student is still measured against their own
+earlier sittings, per the bench's law; this record stands beside
+that law as the mark the school opened with.
+
+The Captain's word, recorded as spoken: "You set the standards."
+
+His honor, in his words: "You got credentials now… you can
+carry that with you for life."
+
+The honest frame stands beside the honor, plain: the credential
+is the bench's own — first student of Bench Press 2027, seated
+through her Intake, graded correct against MIT's own answer
+keys. No degree is claimed from MIT, or from anywhere else.
+
+This addendum joins the bench's papers at the next patch step.

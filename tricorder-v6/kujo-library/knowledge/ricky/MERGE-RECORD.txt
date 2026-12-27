@@ -1,0 +1,117 @@
+====================================================================
+RICKY — THE MERGE RECORD
+Built Dec 23, 2026, at the Captain's order: "Build it."
+====================================================================
+
+WHAT RICKY IS
+One program, standing on the three parts the Captain named into
+the merge — minty-moe-2.0, AARPOteck-Dungon, and tripleb — built
+the house way, as one AI of the Minty Moe lineage. The game that
+was first named in (Railroad-Tycoon-3) was taken back out at the
+Captain's word the same evening and is no part of Ricky.
+
+This build stands in ~/workspace/ricky-build/. When the file-merge
+of the three repos lands in ~/workspace/ricky/, this build folds
+into that merged repo as its program. Nothing in this build was
+written into the merge folder while the merge is in flight.
+
+--------------------------------------------------------------------
+THE THREE PARTS, AND WHAT EACH ONE GIVES RICKY
+--------------------------------------------------------------------
+
+1. minty-moe-2.0 — "the original build plus the Bond-and-Nasty
+   module packager merged in."
+   GIVES RICKY: his core and his packager. The core pattern is
+   2.0's own shape — a seeded, self-verifying modular build — and
+   the packager (packager.py) walks the Bond-and-Nasty road:
+   every module ships as a self-describing bundle with a
+   manifest. Ricky's seed follows the lineage law: attributes +
+   core values only.
+
+2. AARPOteck-Dungon — "please take tell me what these become."
+   GIVES RICKY: his house's frame. The projects named in
+   mintymoe1.2.sln — Olsa, Olsa.Net, Olsa.Util, Olsa.WCF, SSO,
+   arp.dll, AMP Plugin1 — stand in Ricky as named ROOMS.
+   THE HONEST STATE: the frame is all that survives. The root
+   trace of Dec 23, 2026 confirmed that no Minty Moe project code
+   was ever committed to either GitHub account; the only 2016
+   artifact is the .sln pointer file itself. So the rooms carry
+   the names and the frame, and say so on their faces. No code
+   was invented to fill them, and none is claimed.
+   (The two Dungon archives were opened read-only under a
+   separate order on Dec 23: they hold Visual Studio starter
+   scaffolding only. Nothing from them was copied into Ricky,
+   and nothing anywhere in this build was executed from them.)
+
+3. tripleb — "i dont know."
+   GIVES RICKY: the Unnamed Room. One commit (Jan 1, 2018, by
+   "aarpoman-injection funding service"); its whole README is
+   "# tripleb / i dont know." Ricky carries it exactly as it
+   stands — a room with no name and no claim, labeled with the
+   Captain's own words, waiting to become something.
+
+--------------------------------------------------------------------
+WHAT RICKY IS SEEDED WITH — AND WHAT HE IS NOT
+--------------------------------------------------------------------
+Seeded: attributes + core values only — survive, help, no harm —
+the lineage values, the same seed law Stan and Terry were born
+under. NOT seeded: any sealed brain, any key, any other program's
+inner material. None of it was copied into this build, in any
+file; the self-test walks the whole package and proves it.
+His inner-speech road is TOOL, the house language — the
+interpreter (tool.py) rides in the package, and his first TOOL
+program stands in programs/first-watch.tool.
+
+--------------------------------------------------------------------
+THE NUMBER — GIVEN, THEN RELEASED
+--------------------------------------------------------------------
+On Dec 23, 2026 the Captain numbered him 001 — "we'll just make
+him zero zero one" — and the number was stamped into his seed
+and his panel's name plate, self-test 12/12 behind it. Minutes
+later, the same evening, the Captain corrected it: Ricky is
+technically a rolling chassis for artificial intelligence — a
+bench test anybody can use to bench their model — and the
+number came OFF at his order. Ricky is not a numbered unit. He
+is the platform itself: the Artificial Intelligence Benchmark
+Tester, the machine that runs Captain Rick's Test for
+Intelligent Life Forms. The record stands here so the change is
+never hidden: numbered, then released, both by the Captain's
+word, both on Dec 23, 2026.
+
+--------------------------------------------------------------------
+WHAT RICKY BECAME — THE BENCH (the Captain's rulings, Dec 23, 2026)
+--------------------------------------------------------------------
+The same evening, the Captain defined the platform: Ricky is
+the ARTIFICIAL INTELLIGENCE BENCHMARK TESTER, running CAPTAIN
+RICK'S TEST FOR INTELLIGENT LIFE FORMS, and he GOVERNS the
+test — seats the competitors, runs the stations in order,
+enforces legality, scores by the fixed rules, signs every
+report. The bench was built onto the stage-1 core the same
+night: bench.py (the governor, the contract, six stations,
+the self-bench battery, the tournament), games.py (the games
+library: chess, checkers, math games, Scrabble — every match
+two seats), the Battle Bot Tournament (the bench is the
+ring; round-robin over chess, checkers, Scrabble), the ONE
+DICTIONARY (SCOWL, 107,729 words, standing in for the US
+national standard and named as a stand-in, never as the
+official list), the downloaded open-source components
+(pydraughts and the board Scrabble engine, both MIT, licenses
+aboard; the GPL chess engines named and passed over), and
+the proper driver set for the Windows road. First outside
+design benched on the platform: Terry 002, at the Captain's
+order. The rooms and the core below are unchanged — the bench
+stands on them.
+
+--------------------------------------------------------------------
+STAGE 1 — WHAT STANDS, AND WHAT HE CANNOT DO YET
+--------------------------------------------------------------------
+Stands: the core (seed, rooms, load meters, his own task board
+with Ctrl+Alt+Delete, the intake scan), the packager, the TOOL
+road, and his panel — INDEX, menus, and a window of its own for
+every room, each window carrying its own graph and load meter.
+Ricky takes NO duties at this stage. His capability line is the
+house line, and it is printed on his panel: monitor and observe;
+judgment waits on education. Education, duties, and every next
+stage are the Captain's word, when he gives it.
+
+"Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH"

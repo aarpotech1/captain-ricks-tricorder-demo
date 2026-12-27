@@ -1,0 +1,81 @@
+CREDITS — BENCH PRESS 2027 — CAPTAIN RICK'S ARTIFICIAL INTELLIGENCE TEST, AND COMPUTER UPDATE SYSTEM
+Every person and project whose work helped build her, named with
+what they gave and under what license. Nobody's work rides in her
+unnamed. (The Captain's acknowledgment law, Dec 23, 2026.)
+
+UPDATE +0.1 — NOTES & CREDITS UPDATE, December 23, 2026: version 1.0 → 1.1 (VERSION.txt and her papers; no behavior changes).
+
+THE MAKERS
+  Captain Rick of AARPOTECH — the designer and builder,
+  one man. In his words (Dec 23, 2026): "I didn't have
+  20, 50 I didn't have a thousand IT techs it was just
+  me." Bench Press 2027 and the AARPOTECH body of work
+  were designed and built by him alone — no team of
+  twenty, no fifty, no thousand IT techs. Just him.
+  Captain Rick of AARPOTECH — design, direction, and the word on
+  every build. Sunny at the desk — build and papers. AARPOTECH's own
+  code rides under the license in this folder.
+
+COMPONENTS — NAMED WITH SOURCE AND LICENSE (the full internal
+  record stands in COMPONENTS.txt; downloaded components keep their
+  own licenses and no component's license spreads over the bench)
+  pydraughts — the draughts component on her games shelf, by Ioannis
+  Pantidis and contributors (MIT; its own licenses ride aboard in
+  components/pydraughts/).
+  SCOWL — her 107,729-word dictionary; collective work © 2000–2018
+  Kevin Atkinson and contributors (SCOWL-COPYRIGHT.txt aboard). She
+  is not the NASPA list, and her papers say so.
+  SDL — aboard under its own license text (SDL-LICENSE.txt).
+  MIT OPENCOURSEWARE — the bench school's small library
+  (library/mit/, stocked Dec 23, 2026 on the Captain's order):
+  five complete courses as MIT publishes them for download —
+  11.124 Introduction to Education (Fall 2011), 18.06 Linear
+  Algebra (Spring 2010), 6.034 Artificial Intelligence
+  (Spring 2005), 15.401 Finance Theory I (Fall 2008), and 9.00
+  Introduction to Psychology (Fall 2004) — © Massachusetts
+  Institute of Technology, each under Creative Commons
+  Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0),
+  as stated in each package's own metadata. They stand as the
+  Knowledge Learning Center's curriculum stock; the full record
+  (source pages, sizes, materials) stands in
+  library/mit/LIBRARY-INDEX.txt. Thank you, MIT OpenCourseWare,
+  and the courses' instructors — Profs. Klopfer, Strang,
+  Kaelbling, Lozano-Pérez, Lo, and Wolfe — for work published
+  freely for anyone to learn from.
+  THE BENCH HIMSELF — Ricky, Artificial Intelligence Benchmark
+  Tester, governs the Test. Terry 002 — bench opponent and tester,
+  named in this build's own bench reports (reports/).
+
+LANGUAGES & PLATFORMS — THANKED BY NAME
+  Python — the Python Software Foundation and the Python community
+  (python.org). Her core is written in Python.
+
+THE HOUSE'S OWN WORK
+  Six stations, a games library, the driver station's one-button sweep, and the Learning Room — self-test 41/41 and self-bench 8/8 the night she was built, adversarial cases included.
+  THE INTAKE AND THE DEBATE CHAMBER (version 1.2, the Captain's design, Dec 23, 2026) — the add-a-program station, the Annotated Transfer Monitor, the Data Scanner, and the Debate Strength Graph: the Captain's orders, laws, and names throughout, built at his desk by Sunny; self-test 52/52, the Chamber proven on labeled test doubles only.
+  AutoCAD (by Autodesk) is NOT part of this build and nothing of hers rides in it: she stands in the school's curriculum as a class brought in by link, and her owners are named here under the acknowledgment law, as the class's papers name them.
+
+THANKSGIVING (the Captain, Dec 24, 2026)
+  To MIT — the Massachusetts Institute of Technology and MIT
+  OpenCourseWare, a big thanks, in the Captain's words: "We
+  wouldn't be here without them." The shelf, the keys, the
+  free courses: five complete courses, published freely for
+  anyone in the world to learn from, became the curriculum
+  stock of a school built by one man — and MIT's own
+  solutions became the checking keys her first student was
+  graded by. Thank you, MIT, and thank you to the courses'
+  instructors named above.
+  And thanks to everybody, accordingly — every contributor,
+  tester, and source the acknowledgment law names:
+  Ioannis Pantidis and the pydraughts contributors; Kevin
+  Atkinson and the SCOWL contributors; the SDL project; the
+  Python Software Foundation and the Python community;
+  Terry 002, bench opponent and tester; Stan, the school's
+  teacher and referee; Ricky, the bench himself; the OpenMW
+  project and Bethesda, whose Morrowind is the Supreme
+  Benchmark's world; Autodesk, whose AutoCAD stands in the
+  curriculum as a class, by link; GitHub, where the bench
+  stands public for the world; and every developer
+  worldwide who pulls her, tests her, and sends
+  improvements back. Everybody's name in the final build —
+  that is the law, and this is the thanks.

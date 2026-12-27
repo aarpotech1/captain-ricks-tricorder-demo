@@ -1,0 +1,19 @@
+{
+ "Olsa.Net/reach.py": "3d9a60a6825e9cbcfed69c73b12bd7d3386078cb727b0cf3d9e15c7c1cff9d55",
+ "Olsa.WCF/REFERENCE.md": "63896e627f12d44977b61ea08419887b41a96dfdedd269a5c86f0e24ce8bd519",
+ "Olsa/Util/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "Olsa/Util/chamber.py": "0adb10bdac0b5f38276be284b9ee3bb0986e4834c52cfd1d0b9b50ab16d780e8",
+ "Olsa/Util/eyes.py": "5e3a040d08dfeb8672b91f33dc7232647cf9a2b3730dd3d6cab5f6a9813ec6e7",
+ "Olsa/Util/gyro.py": "9789142e379922fdbb865806a0551fa0d297a421e686d1e0e8debebb298af86a",
+ "Olsa/Util/maintenance.py": "e2dc06f4a71e6f674a833540ff87acf054ec2434aaa39aafd3661cad2266b822",
+ "Olsa/Util/sound.py": "66ff42d5f2cafe5a7e732c4f51c783820f2f1c41ecf4d9d2104ad6b8ad3a6841",
+ "Olsa/Util/surge.py": "bdf9077a68f36e65d977cbf824d6446976b2380ce3061e8db8df4c60dbb45574",
+ "Olsa/Util/voice.py": "0f389222c9088a5dc4eb1b6b2d07acd31e11b8de31663c70d4bed440b4939235",
+ "Olsa/Util/watchdog.py": "2b704b8e36fcc62c05493c346eabe38ced9fa7cabda788072e5b656e04e38be1",
+ "Olsa/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "Olsa/arp.py": "04975efbc6d7e7da6221278c82ee15c7aeef256ab4a736ec1f9c805344795c2d",
+ "SSO/owner_key.py": "3fd7a54cf1a7333d9f18c5bb3ec224ba504783b24f05fc4c752c1914a484240c",
+ "core/GENESIS.md": "ce58c45256d5e2758a69e73460903048086e79d422d1d008e63dbe9b5b50026e",
+ "core/SPARK.md": "cc1a9aa03358885ba94ba59cba3b4b532c85bb67f2258a61d99b07f21b35c678",
+ "plugins/AMP-Plugin1/plugin.py": "539167823657bd042aebd19535036a0b11e31d4211cab8871439348b330434f1"
+}

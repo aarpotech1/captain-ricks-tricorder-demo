@@ -1,0 +1,37 @@
+name: Zip the Engine Build
+
+# On every push to main (and by hand), package the Engine Build (tricorder-v6)
+# into a zip file and put it on GitHub: as a workflow artifact and as an asset
+# on the "engine-build-latest" release.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zip the Engine Build
+        run: |
+          mkdir -p dist
+          cd tricorder-v6
+          zip -r "../dist/captain-ricks-tricorder-engine-build.zip" . -x "*.DS_Store"
+          cd ..
+          ls -l dist
+      - name: Upload the zip as an artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: captain-ricks-tricorder-engine-build
+          path: dist/captain-ricks-tricorder-engine-build.zip
+      - name: Attach the zip to the latest release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view engine-build-latest >/dev/null 2>&1 || \
+            gh release create engine-build-latest --title "Captain Rick's Tricorder — Engine Build (latest zip)" --notes "The Engine Build, zipped automatically on every push to main."
+          gh release upload engine-build-latest dist/captain-ricks-tricorder-engine-build.zip --clobber

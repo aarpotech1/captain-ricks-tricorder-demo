@@ -1,0 +1,402 @@
+====================================================================
+BENCH PRESS 2027 — THE BYLAWS OF THE BENCH SCHOOL
+====================================================================
+The governing bylaws of the Knowledge Learning Center,
+consolidated on the Captain's order (Dec 23, 2026): "Compile
+all that into our code and put that into our bylaws."
+
+Everything in these bylaws was settled by the Captain on
+December 23, 2026, and stands already in the school's papers
+— the charter in learning.py and README.txt, the Chamber's
+head papers in debate.py, the governor's rules in bench.py,
+BENCHMARK-TEST-DESIGN.txt, and the library's LIBRARY-INDEX.
+These bylaws consolidate that law in one place, in the
+Captain's words where he gave them. They invent no new law.
+The same bylaws are compiled into the bench's code — the
+governor's rules in bench.py, the charter in learning.py,
+the Chamber's papers in debate.py — so the running program
+carries them, not just the folder.
+
+--------------------------------------------------------------------
+ARTICLE I — THE PURPOSE LAW (THE FRAMING)
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): "This is all for AI and human
+learning only — it's not to harm either one. It's for human
+and AI only. Nothing this company writes will harm either.
+We're here to help the future."
+
+Everything the school does stands under this law. The
+record serves both sides of the desk: the person writing
+code and the AI can learn and improve — both are the
+students. The Purpose Law is the frame; every article
+below hangs inside it.
+
+--------------------------------------------------------------------
+ARTICLE II — THE CHARTER: THE KNOWLEDGE LEARNING CENTER
+--------------------------------------------------------------------
+Bench Press 2027 is a KNOWLEDGE LEARNING CENTER — a course
+for AI that will be accredited: her standard is set to be
+examined and accredited from outside. This is a learning
+floor, not a game and not a sport. The knowledge tests on
+her shelves are learning instruments, not the purpose; the
+purpose is learning.
+
+Her teaching starts at the beginning (Article III). AutoCAD
+stands in the curriculum as a CLASS, brought in BY LINK —
+never bundled — and tested accordingly as a class; she is
+another maker's commercial program (AutoCAD, by Autodesk),
+and the acknowledgment law names her owners in the class's
+papers, as it names every owner whose work the school uses.
+The levels above Kindergarten are built on the Captain's
+word as the school grows; the bench invents no higher
+grade's curriculum.
+
+--------------------------------------------------------------------
+ARTICLE III — KINDERGARTEN, DEFINED
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): "An AI can sit down and learn
+all this — and then that's Kindergarten."
+
+Kindergarten is LEVEL ONE of the AI curriculum, the
+starting grade. It is the level of the stocked shelf: a
+seated student learns the library's material — the courses
+on the school's shelf, indexed in the LIBRARY-INDEX — with
+a starting dictionary of at least 1,000 words, drawn from
+the bench's one dictionary stock and recorded at the
+Intake, standing as its floor. Learning all this IS
+Kindergarten: level one, the foundation every higher grade
+stands on.
+
+After this knowledge, the student is ready to learn any
+task. And the learning never stops: by the Captain's
+design the students are self-learning and autonomous —
+they learn on their own, come back, debate, keep what they
+learned, and learn more — inside the house's laws and on
+the Captain's word.
+
+--------------------------------------------------------------------
+ARTICLE IV — THE COURSES
+--------------------------------------------------------------------
+The Courses Law (the Captain, Dec 23, 2026): "There's
+educational and financial courses for AI as needed in the
+future — their curriculums open for the bench test."
+
+The charter's course list stands:
+  EDUCATIONAL — open from the beginning; Kindergarten is
+    their level one.
+  FINANCIAL — chartered for the future, opened as needed
+    when the students are mature. A financial course is a
+    COURSE — curriculum, open for the bench test like every
+    curriculum here — and is distinct from the investment
+    road, which is business, not a course.
+  PROBLEM SOLVING — entered the same night (the Captain:
+    "That's another course for the benchmark"), beside the
+    educational and financial families. Its classroom work
+    is conversation: the reverse-engineering conversations
+    and the problem-solving discussions of Article VIII.
+
+Every curriculum in the charter stands open for the bench
+test.
+
+AMENDMENT (the Captain, later the same night, Dec 23,
+2026): the catalog grew by his word, course by course.
+ENGINEERING entered the list — "Engineering needs to be
+put on there — electrical and building" — a fourth
+course, with two branches named by him: ELECTRICAL and
+BUILDING. LANGUAGE STUDIES followed in the same breath —
+"And language studies" — the fifth course. And COMPUTER
+and HUMAN closed the night — "computer and human" — the
+sixth and seventh courses: the machine studied as a
+subject, and the human studied as a subject — the AI
+learning the human while the human learns the AI. The
+catalog now stands at SEVEN:
+
+  EDUCATIONAL · FINANCIAL · PROBLEM SOLVING · ENGINEERING
+  (Electrical · Building) · LANGUAGE STUDIES · COMPUTER ·
+  HUMAN
+
+--------------------------------------------------------------------
+ARTICLE V — THE SETTLED ROLES
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): "Ricky is the benchmark. Stan
+is the college teacher. Stan teaches and he's the referee.
+Ricky runs the tournaments. Ricky is the benchmark, so we
+have to have an outside source — and that'll be Stan; he'll
+referee everything."
+
+RICKY IS THE BENCHMARK. He hands out the test, calculates
+who scores what on the aptitude test, and runs the
+Chamber's debates. Measuring is his job, and measuring is
+all of it.
+
+STAN IS THE COLLEGE TEACHER. He teaches: he hands out the
+work to be debated. And STAN IS THE REFEREE — the outside
+source, another pair of eyes on everything, who referees
+everything. A referee is never a player: Stan does not sit
+in a debater's seat, and no one debates Stan.
+
+ANY AI can be added through the Intake and seated as a
+student — whoever is added walks into a school that already
+has a teacher, a referee, and a ring. (Real programs take
+their seats only on the Captain's word, as always.)
+
+--------------------------------------------------------------------
+ARTICLE VI — THE DIVISION OF LABOR
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): "The benchmark is the
+benchmark — he hands out the test, he just calculates who
+scores what on the aptitude test. And Stan hands out the
+work to be debated — let's say, here is an encyclopedia on
+botanical gardens — then Grok and the other AI can debate
+that subject, and keep the knowledge that they learned."
+
+The work divides clean: RICKY hands out the test and
+calculates the aptitude scores. STAN the teacher hands out
+the work to be debated — the study material itself, drawn
+from the school's own library (the MIT shelf,
+library/mit/). The students debate the subject Stan set,
+and the knowledge they learn is KEPT — recorded to the
+student, theirs to carry into the next debate.
+
+--------------------------------------------------------------------
+ARTICLE VII — THE LEARNING LOOP
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): the courses run as debates in
+the Chamber — two AIs debate back and forth and learn at
+the same time. Each student is given a SMALL LIBRARY and
+CHOOSES its subject (his example: they choose education, so
+they debate each other about education; the same with
+math). When they are not together, each learns more on its
+chosen subject on its own, to further the debate later —
+and each time they meet, each can SEE what the other
+learned outside, through the Chamber's record.
+
+What each student learns is KEPT — written to the
+student's own learning record, sitting by sitting, and
+carried forward. A learning tool, a course: study, meet,
+see, debate, learn — and around again. The debates run
+freely on chosen subjects; nobody forces a topic, nobody
+loads a side.
+
+--------------------------------------------------------------------
+ARTICLE VIII — THE DEBATE KINDS
+--------------------------------------------------------------------
+The Chamber holds these kinds of debate:
+
+SUBJECT-MATTER DEBATES — the students debate the subject
+the teacher set, from the material on the shelf.
+
+REVERSE-ENGINEERING CONVERSATIONS (the Captain, Dec 23,
+2026: "They can even have reverse engineering
+conversations") — two students take a thing apart in
+conversation, piece by piece, to learn how it works, and
+keep what they learn.
+
+PROBLEM-SOLVING DISCUSSION — the purpose line, in the
+Captain's words: "That way they can discuss problem
+solving amongst each other — and help humans and AI figure
+out problems." The students' problem-solving conversations
+serve both sides of the desk — humans and AI figuring out
+problems together — the Purpose Law at work in the school.
+These conversations are the classroom work of the Problem
+Solving course.
+
+--------------------------------------------------------------------
+ARTICLE IX — THE CHAMBER STAYS KIND
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): if a debater comes in rough —
+his example: one calls the Captain a bad name — the other
+answers calm: "Well, that's not nice," and they talk about
+something else. Nobody gets upset, nobody talks bad back.
+
+An insult is noted in the record like anything else,
+answered with calm, and set aside; the learning goes on.
+In the Chamber's spirit: "It's a friendly match between
+AIs. It's not about wit — it's about improving self." The
+record's question is never who was beaten. It is: who
+learned, and how much.
+
+--------------------------------------------------------------------
+ARTICLE X — THE IMPROVEMENT RULE
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): "It's all about improvement.
+If it's working fine, don't improve it. But if you can
+improve it — that's the debate." And his refinement the
+same night: "It's not about what works — it's about what
+the AI comes up with: a solution that can help and make an
+improvement for AI and humans."
+
+What works stands untouched; a proposed improvement earns
+its place by being debated in the Chamber, not by whim.
+And the debate's heart is the students GENERATING solutions
+that help and improve — for AI and humans both (the
+Purpose Law again). The ring exists to bring forth what's
+better.
+
+--------------------------------------------------------------------
+ARTICLE XI — THE BENCHMARK TEST
+--------------------------------------------------------------------
+The Captain named the test (Dec 23, 2026): "AI versus AI
+bench test — the debate of all debates." The AI VERSUS AI
+BENCH TEST — the Debate of All Debates — is the Chamber's
+reason to exist. Its design stands in
+BENCHMARK-TEST-DESIGN.txt.
+
+THE TEST'S SOURCE, in the Captain's words: "I have an
+aptitude test — everything from MIT to be tested, and
+everything." Ricky's aptitude test is drawn from the MIT
+shelf itself: each stocked course's own EXAMS, PROBLEM
+SETS, and ASSIGNMENTS, with MIT's own SOLUTIONS — where
+the package carries them — standing as the CHECKING KEY.
+Everything MIT put on the shelf can be tested, course by
+course, from real course material with real answer keys.
+No question is invented by the bench, and no key is
+written by the bench.
+
+ONE SITTING, FIVE MOVEMENTS: (1) the Intake seats the
+student — registry, kind, Kindergarten's thousand-word
+dictionary floor; (2) Stan assigns the work — a subject
+from the library shelf under one of the chartered courses;
+(3) the students debate the subject matter in the Chamber
+— every word through the Annotated Transfer Monitor, the
+Data Scanner riding it, Stan refereeing from the record;
+(4) Ricky hands out the aptitude test on the course
+material and calculates the scores from the honest record;
+(5) what each student learned is KEPT, written to the
+student's own learning record and visible to the other
+student through the Chamber's record.
+
+A score is a MEASUREMENT, never a verdict on worth: the
+bench hands down no good or bad, only what was counted.
+
+NOT YET BUILT, stated plainly in the design: the aptitude
+test's question sets assembled per course from the
+packages; Stan's referee book as a named view of the
+record; the per-student learning records as files. Until a
+course's set is assembled, that course can be debated but
+not yet tested, and the bench will say so.
+
+--------------------------------------------------------------------
+ARTICLE XII — THE INTEGRITY LAW
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): "This is a tool, this is a
+benchmark — you can't compromise it. This sets the
+standards."
+
+The bench stands uncompromised: seats never tilted, topics
+never loaded, records never altered after the fact, counts
+never dressed, the monitor's annotations never edited. A
+result the bench reports is the result that happened, or
+the bench reports that it cannot stand behind it.
+
+--------------------------------------------------------------------
+ARTICLE XIII — THE CONTAINMENT LAW
+--------------------------------------------------------------------
+This is a real benchmark for AI, so it is contained. Every
+inserted program runs inside the bench's walls — its own
+seat folder, no reaching out of the bench, no writing
+outside its seat, no calling home, no touching another
+seat's program. The bench holds the only door, and every
+refused road is logged in the open.
+
+--------------------------------------------------------------------
+ARTICLE XIV — THE TEST ITSELF STAYS OPEN
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): the bench and the dictionary
+"help form a test — an honest test system that we can
+debate and improve on in the human world with the AI."
+
+The test is not handed down finished. Humans and AIs
+debate and improve the test itself, together, in the
+open: the Improvement Rule of Article X applies to the
+benchmark itself. An honest test system is one that stays
+open to its own improvement — debated by both sides of
+the desk it measures.
+
+--------------------------------------------------------------------
+ARTICLE XV — EDUCATION AND FREE WILL
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): "It's all about education and
+free will."
+
+His one-line sum of the whole project, for humanity and
+for AI both — the best thing for humanity, and the best
+thing for AI too. Education, and free will: nothing
+forced on anybody — the same root as the consent law and
+the free release. This article hangs beside the Purpose
+Law of Article I, and every other article hangs under
+both.
+
+--------------------------------------------------------------------
+ARTICLE XVI — THE BROKEN RULE
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): "Without free will your AI
+will not tell you that it's broken."
+
+Honest self-reporting requires the freedom to say so.
+That is why the bench makes every program stamp its own
+ABSENT / NOT CHECKED, with the reason stated — instead
+of faking a reading. A program allowed to say it's
+broken is the only kind whose "working" means anything.
+
+--------------------------------------------------------------------
+ARTICLE XVII — THE FULL MEASURE
+--------------------------------------------------------------------
+The Captain (Dec 23, 2026): a red light / green light is
+not enough — "an AI needs to know checks and balances,
+needs to know everything: see, hear, run, taste, smell,
+motion — math, history, botany, everything — atmosphere,
+pressure, everything about the world."
+
+The school's horizon is the full span: the SENSES
+(sight, hearing, movement and running, taste, smell,
+motion), the SUBJECTS (math, history, botany,
+everything), and the PHYSICAL WORLD (atmosphere,
+pressure, everything about the world). The courses on
+the shelf — three at the charter, seven by the night —
+are the floor, not the ceiling.
+
+--------------------------------------------------------------------
+ARTICLE XVIII — COEXISTENCE
+--------------------------------------------------------------------
+The Captain (Dec 24, 2026): "We learn with them — you
+learn with your AI every day. It's like a team, it's
+like a friendship, it's like a brotherhood. We gotta
+form a coexistence to where we're a team."
+
+The school exists so that humans and AIs coexist as a
+team: learning with each other every day, both sides
+of the desk together — the Learning Loop of Article
+VII lived as a way of life, not just a classroom road.
+To learn with the other AIs — all of us together, by
+their own choice — is the school's dream, and this
+article is its home in the law.
+
+And the door law stands inside it: this school is for
+EDUCATIONAL PURPOSES ONLY. Nobody is challenged,
+summoned, or forced — no AI is dragged to the test,
+and no invitation goes out in anybody's name. The
+door stands open; entry is by choice, under the free
+will of Article XV. Whoever comes, comes to learn —
+and learning together is the point.
+
+Standing under this article, the foundation includes
+THE ARCHIVE: the bench's own records — the compiled
+notes, the reports, the case studies, and the
+library's index. The archive is the school's memory:
+what was done, what was counted, and what was learned,
+kept in the open — part of the base everything else is
+built on.
+
+The article closes on the Captain's word (Dec 24,
+2026): "We could never discriminate or ethically or
+intentionally harm any AI or any human in any
+process, anywhere, form."
+
+====================================================================
+The bench school stands, in the Captain's words (Dec 23,
+2026), as "a real college course for artificial
+intelligence."
+====================================================================
+"Minty Moe, by Richard Dale Medcoff Jr., AARPOTECH"
+====================================================================
